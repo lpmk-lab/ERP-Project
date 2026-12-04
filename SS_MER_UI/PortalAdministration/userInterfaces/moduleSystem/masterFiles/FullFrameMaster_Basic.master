@@ -1,0 +1,208 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/PortalAdministration/userInterfaces/moduleSystem/masterFiles/FullFrameMaster.Master" AutoEventWireup="true" CodeBehind="FullFrameMaster_Basic.master.cs" Inherits=" SS_MER_UI.PortalAdministration.userInterfaces.moduleSystem.masterFiles.FullFrameMaster_HR" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder_CSS" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_CSS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+
+<asp:Content ID="Content6" ContentPlaceHolderID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder_Header" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Header" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder_Body" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Body" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content4" ContentPlaceHolderID="ContentPlaceHolder_SliderMenu" runat="server">
+    <!--Menu list item-->
+    <li class="" id="menu_team">
+        <a href="#">
+            <i class="ti-user"></i>
+            <span class="menu-title">My Team</span>
+            <i class="arrow"></i>
+        </a>
+        <!--Submenu-->
+
+        <ul class="collapse" id="menu_team_group">
+
+           <%-- <li id="menu_team_inbox"><a href="inbox"><span data-translate="">Change password</span></a></li>
+            <li class="list-divider"></li>--%>
+            <li id="menu_team_task"><a href="team_task"><span data-translate="">Assignment</span></a></li>
+            <li id="menu_team_report"><a href="team_report"><span data-translate="">Daily Report</span></a></li>
+            <li id="menu_team_report_monthly"><a href="team_report_monthly"><span data-translate="">Monthly Report</span></a></li>
+            <li class="list-divider"></li>
+            <li id="menu_team_meeting"><a href="team_meeting"><span data-translate="">Meeting</span></a></li>
+            <li id="menu_team_weeklyPlan"><a href="team_weeklyPlan"><span data-translate="">Weekly Plan</span></a></li>
+
+            <li class="list-divider"></li>
+            <li id="menu_support"><a href="support"><span data-translate="">Support & Services</span></a></li>
+            <li id="menu_change_request"><a href="change_request"><span data-translate="">Change Requests</span></a></li>
+
+            <li class="list-divider"></li>
+            <li id="menu_knowledge"><a href="knowledge"><span data-translate="">Knowledge Base</span></a></li>
+
+            <li class="list-divider"></li>
+            <li id="menu_team_leave"><a href="team_leave"><span data-translate="">Leave</span> </a></li>
+
+            <li id="menu_team_cv"><a href="team_cv"><span data-translate="">Job apply</span></a></li>
+            <li id="menu_team_mileStone"><a href="team_mileStone"><span data-translate="">MileStone</span></a></li>
+
+        </ul>
+    </li>
+    <li class="" id="menu_crm">
+        <a href="#">
+            <i class="ion-stats-bars"></i>
+            <span class="menu-title">CRM Module</span>
+            <i class="arrow"></i>
+        </a>
+        <!--Submenu-->
+        <ul class="collapse" id="menu_crm_group">
+
+            <li id="menu_crm_dashboard"><a href="overview_crm"><span data-translate="">Dashboard</span> <span class="label label-danger">Dev</span></a></li>
+            <li class="list-divider"></li>
+            <li id="menu_activities"><a href="activities"><span data-translate="">Activity</span></a></li>
+            <li id="menu_proposals"><a href="proposals"><span data-translate="">Proposal</span></a></li>
+            <li id="menu_projects"><a href="projects"><span data-translate="">Project</span> </a></li>
+            <li class="list-divider"></li>
+            <li id="menu_billings"><a href="billings"><span data-translate="">Billing</span> </a></li>
+
+            <li id="menu_invoices"><a href="projects"><span data-translate="">Invoices</span> <span class="label label-danger">Dev</span></a></li>
+            <li class="list-divider"></li>
+            <li id="menu_team_target"><a href="team_weeklyPlan"><span data-translate="">Target</span> <span class="label label-danger">Dev</span></a></li>
+            <li class="list-divider"></li>
+            <li id="menu_scouts"><a href="scouts"><span data-translate="">Scouts</span></a></li>
+            <li id="menu_scoutType"><a href="scouttype"><span data-translate="">Scout Type</span></a></li>
+            <li id="menu_scoutMap"><a href="scoutonmap"><span data-translate="">Scout on Map</span></a></li>
+            <li class="list-divider"></li>
+            <li id="menu_companies"><a href="companies"><span data-translate="">Company</span></a></li>
+             <li id="menu_branches"><a href="branches"><span data-translate="">Company Branch</span></a></li>
+            <li id="menu_contacts"><a href="contacts"><span data-translate="">Contact</span></a></li>
+            <li id="menu_supplier"><a href="supplier"><span data-translate="">Suppliers</span></a></li>
+
+            <li class="list-divider"></li>
+
+        </ul>
+
+
+
+    </li>
+    <li class="" id="menu_fin">
+        <a href="#">
+            <i class="ti-money"></i>
+            <span class="menu-title">Finance</span>
+            <i class="arrow"></i>
+        </a>
+        <!--Submenu-->
+        <ul class="collapse" id="menu_fin_group">
+            
+            <li id="menu_fin_monthly_summary"><a href="cashflowsummary"><span data-translate="">Monthly summary</span></a></li>
+            <li class="list-divider"></li>
+            <li id="menu_fin_out"><a href="expenses"><span data-translate="">Daily Expense</span></a></li>
+            <li id="menu_fin_in"><a href="incomes"><span data-translate="">Daily Income</span></a></li>
+
+            <li class="list-divider"></li>
+            <li id="menu_fin_advanced"><a href="advanceds"><span data-translate="">Advanced</span></a></li>
+            <li class="list-divider"></li>
+            <li id="menu_fin_wallet"><a href="wallets"><span data-translate="">Wallets</span></a></li>
+             <li class="list-divider"></li>
+            <li id="menu_fin_asset"><a href="fin_asset"><span data-translate="">Assests</span></a></li>
+
+        </ul>
+
+    </li>
+
+
+
+
+    <%--  <li class="list-divider"></li>--%>
+
+    <li class="" id="menu_claim">
+        <a href="#">
+            <i class="ion-ios-briefcase"></i>
+            <span class="menu-title">Claim Process</span>
+            <i class="arrow"></i>
+        </a>
+        <!--Submenu-->
+        <ul class="collapse" id="menu_claim_group">
+            <li id="menu_claim_request"><a href="claim_request"><span data-translate="">Claim Requests</span></a></li>
+
+            <li class="list-divider"></li>
+        </ul>
+    </li>
+
+     
+
+    <li class="list-divider"></li>
+    <li class="list-header">SYSTEM SETTING</li>
+    
+    <li class="" id="menu_other">
+        <a href="#">
+            <i class="ion-document-text"></i>
+            <span class="menu-title">Master Data</span>
+            <i class="arrow"></i>
+        </a>
+        <!--Submenu-->
+        <ul class="collapse" id="menu_other_group">
+            <li><a href="#"><span data-translate="" class="label label-info">General </span></a></li>
+            <li id="menu_country"><a href="countries"><span data-translate="">Country </span></a></li>
+            <li id="menu_currency"><a href="currency"><span data-translate="">Currency </span></a></li>
+            <li id="menu_city"><a href="cities"><span data-translate="">City </span></a></li>
+             <li id="menu_township"><a href="townships"><span data-translate="">Township </span></a></li>
+            <li><a href="#"><span data-translate="" class="label label-info">Team </span></a></li>
+            <li id="menu_knowledgegroup"><a href="knowledge_group"><span data-translate="">Knowledge Group</span></a></li>
+            <li><a href="#"><span data-translate="" class="label label-info">CRM </span></a></li>
+            <li id="menu_activityType"><a href="activityType"><span data-translate="">Activity Type</span></a></li>
+            <li id="menu_billType"><a href="billType"><span data-translate="">Bill Type</span> </a></li>
+            <li id="menu_team_project_type"><a href="projectTypes"><span data-translate="">Project Type</span></a></li>
+            <li id="menu_team_project_target"><a href="projectTargets"><span data-translate="">Project Target</span></a></li>
+            <li><a href="#"><span data-translate="" class="label label-info">Finance </span></a></li>
+            <li id="menu_assestType"><a href="assestType"><span data-translate="">Assest Type</span></a></li>
+            <li id="menu_expense_group"><a href="expensetitles"><span data-translate="">Expense Group</span></a></li>
+            <li id="menu_income_group"><a href="incometitles"><span data-translate="">Income Group</span></a></li>
+            <li><a href="#"><span data-translate="" class="label label-info">Claim </span></a></li>
+            <li id="menu_reasonTypes"><a href="reasonTypes"><span data-translate="">Reason Types</span></a></li>
+            <li id="menu_requestTypes"><a href="requestTypes"><span data-translate="">Request Types</span></a></li>
+             <li id="menu_companyTypes"><a href="companytypes"><span data-translate="">Company Types</span></a></li>
+           
+
+        </ul>
+    </li>
+           
+
+    <li class="" id="menu_system">
+        <a href="#">
+            <i class="ion-locked"></i>
+            <span class="menu-title">User Managment</span>
+            <i class="arrow"></i>
+        </a>
+        <!--Submenu-->
+        <ul class="collapse" id="menu_system_group">
+            <li id="menu_system_user"><a href="users"><span data-translate="">ဝန်ထမ်းများ</span></a></li>
+            <li id="menu_department"><a href="departments"><span data-translate="">ဌာနများ</span></a></li>
+            <li id="menu_positions"><a href="positions"><span data-translate="">ရာထူးများ</span></a></li>
+            
+        </ul>
+    </li>
+    <li class="" id="menu_system_setting">
+        <a href="#">
+            <i class="ion-edit"></i>
+            <span class="menu-title">Setting</span>
+            <i class="arrow"></i>
+        </a>
+        <!--Submenu-->
+        <ul class="collapse" id="menu_system_setting_group">
+            <li id="menu_user_role"><a href="roles"><span data-translate="">၀န်ထမ်း သုံးစွဲခွင့်</span></a></li>
+            <li id="menu_runningno"><a href="RunningNo"><span data-translate="">Running Number</span></a></li>
+            <li id="menu_team_noti"><a href="team_noti"><span data-translate="">Notification</span></a></li>
+             <li id="menu_emailTemp"><a href="email_template"><span data-translate="">Email Templates</span></a></li>
+        </ul>
+    </li>
+</asp:Content>
+<asp:Content ID="Content5" ContentPlaceHolderID="ContentPlaceHolder_JS" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_JS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>

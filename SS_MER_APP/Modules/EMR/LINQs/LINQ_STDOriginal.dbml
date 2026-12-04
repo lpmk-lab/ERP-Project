@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="ERP_STD" Class="LINQ_STDOriginalDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="WebSettings" ConnectionString="Data Source=.;Initial Catalog=ERP_STD;User ID=rgbdeveloper" SettingsObjectName="System.Configuration.ConfigurationManager.ConnectionStrings" SettingsPropertyName="ERP_STDConnectionString1" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.Mst_Brand" Member="Mst_Brandnews">
+    <Type Name="Mst_Brandnew">
+      <Column Name="BrandID" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="BrandName" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="ContactInfo" Type="System.String" DbType="NVarChar(2000)" CanBeNull="true" />
+      <Column Name="Remark" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="Active" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="LastAction" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ImageID" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ShortCode1" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ShortCode2" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Mst_Item" Member="Mst_Itemnews">
+    <Type Name="Mst_Itemnew">
+      <Column Name="ItemID" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="BarCode" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="ItemNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="ItemTypeID" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="SupplierID" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="BrandID" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ItemPrice" Type="System.Decimal" DbType="Decimal(18,2) NOT NULL" CanBeNull="false" />
+      <Column Name="ItemPrice2" Type="System.Decimal" DbType="Decimal(18,2) NOT NULL" CanBeNull="false" />
+      <Column Name="ItemPrice3" Type="System.Decimal" DbType="Decimal(18,2) NOT NULL" CanBeNull="false" />
+      <Column Name="Remark" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="Active" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="LastAction" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ImageID" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ShortCode1" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ShortCode2" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="WarningLevelQuantity" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="BarcodeImage" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PackageLevel1Name" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PackageLevel1Qty" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="PackageLevel1SellPrice" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="PackageLevel2Name" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PackageLevel2Qty" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="PackageLevel2SellPrice" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="PackageLevel3Name" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PackageLevel3Qty" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="PackageLevel3SellPrice" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="NotAvaliable" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="StockType" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="IsExpiryDateCheck" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Mst_ItemView" Member="Mst_ItemnewViews">
+    <Type Name="Mst_ItemnewView">
+      <Column Name="ItemID" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ItemName" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="ItemTypeID" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="SupplierID" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="BrandID" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ItemPrice" Type="System.Decimal" DbType="Decimal(18,2) NOT NULL" CanBeNull="false" />
+      <Column Name="Remark" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="Active" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="LastAction" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ItemTypeName" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="BrandName" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="SupplierName" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="CreatedByCode" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ModifiedByCode" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="BarCode" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="ItemNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ImageID" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ShortCode1" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ShortCode2" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="WarningLevelQuantity" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ItemPrice2" Type="System.Decimal" DbType="Decimal(18,2) NOT NULL" CanBeNull="false" />
+      <Column Name="ItemPrice3" Type="System.Decimal" DbType="Decimal(18,2) NOT NULL" CanBeNull="false" />
+      <Column Name="ParentTypeName" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Title" Type="System.String" DbType="NVarChar(1004)" CanBeNull="true" />
+      <Column Name="IsParent" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Type_Seq" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Parent_Type_Seq" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ParentID" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BarcodeImage" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PackageLevel1Name" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PackageLevel1Qty" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="PackageLevel1SellPrice" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="PackageLevel2Name" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PackageLevel2Qty" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="PackageLevel2SellPrice" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="PackageLevel3Name" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PackageLevel3Qty" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="PackageLevel3SellPrice" Type="System.Decimal" DbType="Decimal(18,2)" CanBeNull="true" />
+      <Column Name="NotAvaliable" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="StockType" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="IsExpiryDateCheck" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Mst_Customer" Member="Mst_Customernews">
+    <Type Name="Mst_Customernew">
+      <Column Name="CustomerID" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="CustomerName" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="PhoneNo" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Address" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="ShortCode1" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="ShortCode2" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Remark" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="Active" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="LastAction" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="IsPartner" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Key1Name" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Key1Position" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Key1MobileNo" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Key1OfficePhoneNo" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Key1Address" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Key2Name" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Key2Position" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Key2MobileNo" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Key2OfficePhoneNo" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="ContactDate" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="SalePersonID" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ST_Location" Member="Mst_Locationnews">
+    <Type Name="Mst_Locationnew">
+      <Column Name="StockLocationID" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="LocationCode" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="LocationName" Type="System.String" DbType="NVarChar(300) NOT NULL" CanBeNull="false" />
+      <Column Name="ContactInfo" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="Remark" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Column Name="Active" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="LastAction" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="IsDefaultLocation" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Mst_ServicePackage" Member="Mst_ServicePackagenews">
+    <Type Name="Mst_ServicePackagenew">
+      <Column Name="ServicePackageID" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ServiceType" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ServicePackageLabel" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="AdditionalFeeTitle1" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="AdditionalFeeAmount1" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="AdditionalFeeTitle2" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="AdditionalFeeAmount2" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="Active" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="LastAction" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Mst_ServicePerson" Member="Mst_ServicePersonnews">
+    <Type Name="Mst_ServicePersonnew">
+      <Column Name="ServicePersonID" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ServicePersonName" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Address" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PhoneNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Position" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Active" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="LastAction" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Mst_ServicePackageItem" Member="Mst_ServicePackageItemnews">
+    <Type Name="Mst_ServicePackageItemnew">
+      <Column Name="ServicePackageItemID" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ServicePackageID" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ItemID" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="DefaultItemQty" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ItemPrice" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="ItemCost" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="Active" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="LastAction" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Mst_ServicePackageFee" Member="Mst_ServicePackageFees">
+    <Type Name="Mst_ServicePackageFee">
+      <Column Name="ServicePackageFeeID" Type="System.String" DbType="NVarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ServicePackageID" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ServicePersonID" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="DefaultServiceFee" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="AdditionalServiceTitle1" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="AdditionalServiceTitle2" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="AdditionalServiceAmount1" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="AdditionalServiceAmount2" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="Active" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedBy" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ModifiedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="LastAction" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+</Database>

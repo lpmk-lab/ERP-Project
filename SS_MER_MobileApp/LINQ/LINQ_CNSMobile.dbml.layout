@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 19.75, 8.5" name="LINQ_CNSMobile">
+  <DataContextMoniker Name="/LINQ_CNSMobileDataContext" />
+  <nestedChildShapes>
+    <classShape Id="43121196-0ce8-4d41-aae2-195c9cf3ccc2" isExpanded="false" absoluteBounds="2.75, 0.75, 1.25, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/EMR_ItemVIew" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5d629320-16c4-40f1-985e-05eed28dd24c" absoluteBounds="2.7649999999999997, 1.21, 1.9700000000000002, 4.8646240234375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4126a577-ec71-4b23-bf1d-71d6bcb44b58" isExpanded="false" absoluteBounds="4.125, 0.75, 1.625, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/EMR_ItemBarcodeView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ea43cfc2-72fe-48af-9f9a-53c1c9b25bdb" absoluteBounds="4.14, 1.21, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5328551b-f79c-4911-b720-ffd0eb0e27ac" isExpanded="false" absoluteBounds="0.5, 0.75, 2, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/SysUser" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fe330edf-337b-4295-b4f6-316fd494d1fe" absoluteBounds="0.51499999999999968, 1.21, 1.9700000000000002, 4.8646240234375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ff9b1a39-4e77-4e7b-82fb-ce8429418162" isExpanded="false" absoluteBounds="0.5, 1.5, 2, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/SysUserView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1a99a8d0-7f16-4442-979e-03303b31af69" absoluteBounds="0.51499999999999968, 1.96, 1.9700000000000002, 6.2107340494791661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="71683285-cea6-4e48-bb5d-0b1d1aba1b9a" isExpanded="false" absoluteBounds="5.875, 0.75, 1.25, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/EMR_ItemUOM" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7a31b02f-581e-4659-a7ee-c4ece480ae25" absoluteBounds="5.89, 1.21, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c1360703-4418-476e-b83c-de770365ff69" isExpanded="false" absoluteBounds="7.375, 0.75, 1.25, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/EMR_Generic" />
+      <nestedChildShapes>
+        <elementListCompartment Id="72465809-d79c-418c-ad01-1f16e4c045d6" absoluteBounds="7.3900000000000006, 1.21, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ee3c345e-8937-48e8-8310-b67c5e6bd26d" isExpanded="false" absoluteBounds="8.875, 0.75, 1.375, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/INV_MR" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4138f762-3763-4dd7-98a6-0bafc7a8c293" absoluteBounds="8.89, 1.21, 1.9700000000000002, 3.7108154296875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8b5e435c-c7ea-42fa-96a2-3c8c347b7675" isExpanded="false" absoluteBounds="9, 1.375, 1.25, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/INV_MRItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="98e4adb4-1694-4644-a80d-aed18ce4da99" absoluteBounds="9.015, 1.835, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2d9ed139-d500-4a55-a127-6bd41b421c9c" isExpanded="false" absoluteBounds="10.5, 1.375, 1.375, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/INV_StoreIssueView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2f0dffe0-b884-402e-91ca-433997b35eb6" absoluteBounds="10.515, 1.835, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bc9391e6-2a57-4bfb-8c72-caf68a799255" isExpanded="false" absoluteBounds="12, 0.75, 1.5, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/INV_StoreIssueItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0d772edb-1e31-4eda-8be6-1f806a80c9b5" absoluteBounds="12.015, 1.21, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c447f2a3-5b87-41aa-b60f-48a7663d7411" isExpanded="false" absoluteBounds="13.75, 0.75, 1.875, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/EMR_ItemUOMConversion" />
+      <nestedChildShapes>
+        <elementListCompartment Id="81348ff0-47ce-4cf9-b326-8f5923230b6f" absoluteBounds="13.765, 1.21, 1.9700000000000002, 2.941609700520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d4a06543-dd92-4a07-b715-6c7520ddd292" isExpanded="false" absoluteBounds="15.625, 1.625, 2, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/EMR_StationView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d5de1eed-a3fc-4941-bc6e-70400f913fe3" absoluteBounds="15.64, 2.085, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e94450ca-7e7f-4265-ae65-0d47279e492c" isExpanded="false" absoluteBounds="17.875, 1.625, 1.625, 0.45">
+      <DataClassMoniker Name="/LINQ_CNSMobileDataContext/INV_MRItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8ac3a8da-3b45-4e48-b035-d1da78ac5ce8" absoluteBounds="17.89, 2.085, 1.9700000000000002, 6.0184326171875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

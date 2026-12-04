@@ -1,0 +1,1185 @@
+[
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleTeam/TeamTask/TeamTask.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleTeam/TeamTask/pageTeamTask.js",
+      "PortalAdministration/userInterfaces/moduleTeam/TeamTask/pageTeamTaskDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleTeam/TeamReport/pageTeamReport.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleTeam/TeamReport/pageTeamReport.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleTeam/TeamReport/pageTeamReports.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleTeam/TeamReport/pageTeamReports.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleTeam/Knowledge/pageKnowledge.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleTeam/Knowledge/pageKnowledge.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleTeam/Knowledge/pageKnowledgeDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleTeam/Knowledge/pageKnowledgeDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleSystem/masterFiles/FullFrameMaster.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleSystem/masterFiles/FullFrameMaster.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/systematic/jquery.systematic.common.min.js",
+    "inputFiles": [
+      "PortalAdministration/plugins/systematic/jquery.systematic.common.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/systematic/jquery.systematic.language.min.js",
+    "inputFiles": [
+      "PortalAdministration/plugins/systematic/jquery.systematic.language.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomCustomer/pageEcomCustomerDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomCustomer/pageEcomCustomerDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomBrand/pageBrand.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomBrand/pageBrand.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomBrand/pageBrandDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomBrand/pageBrandDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomCustomer/pageEcomCustomer.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomCustomer/pageEcomCustomer.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomCustomerFavourite/pageFavourite.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomCustomerFavourite/pageFavourite.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomCustomerFavourite/pageFavouriteDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomCustomerFavourite/pageFavouriteDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomCustomerReview/pageEcomCustomerReview.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomCustomerReview/pageEcomCustomerReview.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomCustomerReview/pageEcomCustomerReviewDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomCustomerReview/pageEcomCustomerReviewDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomMainCategory/pageMainCategory.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomMainCategory/pageMainCategory.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomMainCategory/pageMainCategoryDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomMainCategory/pageMainCategoryDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomMainCategory/pageMainCategoryList.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomMainCategory/pageMainCategoryList.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomProduct/pageEComProduct.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomProduct/pageEComProduct.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomProduct/pageEComProductDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomProduct/pageEComProductDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomProduct/pageEComProductList.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomProduct/pageEComProductList.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomProduct/pageProductExcelUpload.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomProduct/pageProductExcelUpload.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomProductGroup/pageProductGroup.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomProductGroup/pageProductGroup.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleECom/EcomProductGroup/pageProductGroupDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleECom/EcomProductGroup/pageProductGroupDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEComPublic/pageContact.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEComPublic/pageContact.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEComPublic/pageHome.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEComPublic/pageHome.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/Job_Category/pageJob_Category.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/Job_Category/pageJob_Category.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/Job_Category/pageJob_CategoryDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/Job_Category/pageJob_CategoryDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/JobApply/pageJobApply.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/JobApply/pageJobApply.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/JobApply/pageJobApplyDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/JobApply/pageJobApplyDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/JobCV/pageJobCV.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/JobCV/pageJobCV.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/JobCV/pageJobCVDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/JobCV/pageJobCVDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/JobSeeker/pageSeeker.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/JobSeeker/pageSeeker.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/JobSeeker/pageSeekerDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/JobSeeker/pageSeekerDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/Survey/pageSurvey.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/Survey/pageSurvey.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/Survey/pageSurveyDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/Survey/pageSurveyDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/SurveyAnswer/pageAnswer.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/SurveyAnswer/pageAnswer.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/SurveyAnswer/pageAnswerDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/SurveyAnswer/pageAnswerDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/SurveyAnswerItem/pageAnswerItem.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/SurveyAnswerItem/pageAnswerItem.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/SurveyAnswerItem/pageAnswerItemDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/SurveyAnswerItem/pageAnswerItemDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/SurveyItem/pageSurveyItem.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/SurveyItem/pageSurveyItem.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/SurveyItem/pageSurveyItemDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/SurveyItem/pageSurveyItemDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/SurveyItemSuggestion/pageSurveyItemSuggestion.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/SurveyItemSuggestion/pageSurveyItemSuggestion.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleJobCV/SurveyItemSuggestion/pageSurveyItemSuggestionDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleJobCV/SurveyItemSuggestion/pageSurveyItemSuggestionDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCheckIn/CHK_CheckIn/pageCheckIn.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCheckIn/CHK_CheckIn/pageCheckIn.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCheckIn/CHK_CheckIn/pageCheckInDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCheckIn/CHK_CheckIn/pageCheckInDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCheckIn/CHK_Staff/pageStaff.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCheckIn/CHK_Staff/pageStaff.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCheckIn/CHK_Staff/pageStaffDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCheckIn/CHK_Staff/pageStaffDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCheckIn/CHK_Staff/pageStaffExcelUpload.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCheckIn/CHK_Staff/pageStaffExcelUpload.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/modulePublicPortal/pageChangePW.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/modulePublicPortal/pageChangePW.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/modulePublicPortal/pageContact.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/modulePublicPortal/pageContact.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/modulePublicPortal/pageForgotPW.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/modulePublicPortal/pageForgotPW.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/modulePublicPortal/pageLogin.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/modulePublicPortal/pageLogin.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/modulePublicPortal/pageRegister.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/modulePublicPortal/pageRegister.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleSinglePortal/moduleNews/pageNews.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleSinglePortal/moduleNews/pageNews.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleSinglePortal/moduleNews/pageNewsDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleSinglePortal/moduleNews/pageNewsDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleSinglePortal/moduleNewsGroup/pageNewsGroup.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleSinglePortal/moduleNewsGroup/pageNewsGroup.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleSinglePortal/moduleNewsGroup/pageNewsGroupDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleSinglePortal/moduleNewsGroup/pageNewsGroupDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleStaffAdmin/Login/LoginStaffAdmin.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleStaffAdmin/Login/LoginStaffAdmin.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/CICompany/pageCICompanyDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/CICompany/pageCICompanyDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/CICompany/pageCICompany.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/CICompany/pageCICompany.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/CIPlace/pageCIPlaceDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/CIPlace/pageCIPlaceDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/CIPlace/pageCIPlace.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/CIPlace/pageCIPlace.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/CISchedule/pageCISchedule.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/CISchedule/pageCISchedule.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/CISchedule/pageCIScheduleDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/CISchedule/pageCIScheduleDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitQuestion/pageQuestion.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitQuestion/pageQuestion.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitQuestion/pageQuestionDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitQuestion/pageQuestionDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitAnswer/pageAnswer.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitAnswer/pageAnswer.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitAnswer/pageAnswerDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitAnswer/pageAnswerDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitParticpant/pageParticipant.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitParticpant/pageParticipant.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitParticpant/pageParticipantDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitParticpant/pageParticipantDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitDailyParticipant/pageDailyParticipant.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitDailyParticipant/pageDailyParticipant.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitSession/pageCSitSessionDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitSession/pageCSitSessionDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitSurveyRequest/pageSurveyRequest.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitSurveyRequest/pageSurveyRequest.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitSurveyRequest/pageSurveyRequestDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitSurveyRequest/pageSurveyRequestDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSitPublicPortal/pageLogin.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSitPublicPortal/pageLogin.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSitPublicPortal/pageRequest.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSitPublicPortal/pageRequest.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitSurvey/pageSurvey.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitSurvey/pageSurvey.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitSurvey/pageSurveyDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitSurvey/pageSurveyDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/MstCity/pageMstCity.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/MstCity/pageMstCity.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/MstCity/pageMstCityDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/MstCity/pageMstCityDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/MstTownship/pageMstTownshipDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/MstTownship/pageMstTownshipDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/MstTownship/pageMstTownship.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/MstTownship/pageMstTownship.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/MstCountry/pageMstCountry.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/MstCountry/pageMstCountry.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/MstCountry/pageMstCountryDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/MstCountry/pageMstCountryDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/MstStage/pageMstStage.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/MstStage/pageMstStage.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/MstStage/pageMstStageDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/MstStage/pageMstStageDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitMasterPage/FullFrameMaster_CSitMaster.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitMasterPage/FullFrameMaster_CSitMaster.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEComPublic/pageProduct_List.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEComPublic/pageProduct_List.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEComPublic/pageProduct_detail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEComPublic/pageProduct_detail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleCSit/CSitSurveyRequest/pageSurveyRequestExcel.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleCSit/CSitSurveyRequest/pageSurveyRequestExcel.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/category/page_category.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/category/page_category.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/market/page_market.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/market/page_market.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/price/page_priceDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/price/page_priceDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/price/page_priceList.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/price/page_priceList.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/newsCategory/page_newsCategory.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/newsCategory/page_newsCategory.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/ads/page_ads.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/ads/page_ads.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/ads/page_adsdetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/ads/page_adsdetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/commodity/page_commodity.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/commodity/page_commodity.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/commodity/page_commoditydetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/commodity/page_commoditydetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/faq/page_faq.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/faq/page_faq.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/faq/page_faqdetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/faq/page_faqdetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/master/FullFrameMaster_Armo.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/master/FullFrameMaster_Armo.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/News/page_NewsDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/News/page_NewsDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/News/page_NewsList.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/News/page_NewsList.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/prize/page_prizeDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/prize/page_prizeDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/prize/page_prizeList.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/prize/page_prizeList.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/survey/page_surveyDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/survey/page_surveyDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/survey/page_surveyList.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/survey/page_surveyList.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/surveyAnswer/page_surveyAnswerDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/surveyAnswer/page_surveyAnswerDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/surveyAnswer/page_surveyAnswerList.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/surveyAnswer/page_surveyAnswerList.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/unit/page_unit.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/unit/page_unit.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/welcome_notification/page_Notification.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/welcome_notification/page_Notification.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmo/welcome_notification/page_NotificationDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmo/welcome_notification/page_NotificationDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/brand/page_Brand.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/brand/page_Brand.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/brand/page_BrandDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/brand/page_BrandDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/car/page_Car.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/car/page_Car.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/car/page_CarDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/car/page_CarDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/city/page_city.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/city/page_city.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/city/page_citydetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/city/page_citydetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/country/page_country.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/country/page_country.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/country/page_countrydetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/country/page_countrydetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/customer/page_customer.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/customer/page_customer.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/customer/page_customerdetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/customer/page_customerdetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/invoice/page_SaleInvoiceDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/invoice/page_SaleInvoiceDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/invoice/page_SaleInvoices.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/invoice/page_SaleInvoices.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/item/page_Item.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/item/page_Item.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/item/page_ItemDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/item/page_ItemDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/itemGroup/page_itemGroup.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/itemGroup/page_itemGroup.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/order/page_OrderDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/order/page_OrderDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/order/page_OrderList.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/order/page_OrderList.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/ordLeader/page_Leader.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/ordLeader/page_Leader.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/ordLeader/page_LeaderDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/ordLeader/page_LeaderDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/ordWarehouse/page_Warehouse.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/ordWarehouse/page_Warehouse.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/salePerson/page_salePerson.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/salePerson/page_salePerson.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleArmoOrdering/township/page_township.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleArmoOrdering/township/page_township.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/Doctor/pageMstDoctor.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/Doctor/pageMstDoctor.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/Doctor/pageMstDoctorDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/Doctor/pageMstDoctorDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/Mst_location/pageMst_location.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/Mst_location/pageMst_location.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstBrand/pageMstBrandDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstBrand/pageMstBrandDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstBrand/pageMstBrand.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstBrand/pageMstBrand.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstSupplier/pageMstSupplier.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstSupplier/pageMstSupplier.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstSupplier/pageMstSupplierDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstSupplier/pageMstSupplierDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/stockIn/pageStockIn.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/stockIn/pageStockIn.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/jquery-ui/jquery-ui.min.min.css",
+    "inputFiles": [
+      "PortalAdministration/plugins/jquery-ui/jquery-ui.min.css"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/jquery-ui/jquery-ui.min.js",
+    "inputFiles": [
+      "PortalAdministration/plugins/jquery-ui/jquery-ui.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/js/nifty.min.js",
+    "inputFiles": [
+      "PortalAdministration/js/nifty.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/datatables/media/js/jquery.dataTables.min.js",
+    "inputFiles": [
+      "PortalAdministration/plugins/datatables/media/js/jquery.dataTables.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/cookie/jquery.cookie.min.js",
+    "inputFiles": [
+      "PortalAdministration/plugins/cookie/jquery.cookie.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/moment/moment.min.js",
+    "inputFiles": [
+      "PortalAdministration/plugins/moment/moment.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/period_picker.5.4.2.pro/jquery.periodpicker.min.css",
+    "inputFiles": [
+      "PortalAdministration/plugins/period_picker.5.4.2.pro/jquery.periodpicker.css"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/jquery-loading/jquery.loading.min.js",
+    "inputFiles": [
+      "PortalAdministration/plugins/jquery-loading/jquery.loading.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/js/demo/nifty-demo.min.js",
+    "inputFiles": [
+      "PortalAdministration/js/demo/nifty-demo.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/css/font-awesome.min.css",
+    "inputFiles": [
+      "PortalAdministration/css/font-awesome.css"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/css/nifty.min.css",
+    "inputFiles": [
+      "PortalAdministration/css/nifty.css"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/toastr/toastr.min.css",
+    "inputFiles": [
+      "PortalAdministration/plugins/toastr/toastr.css"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/css/demo/nifty-demo.min.css",
+    "inputFiles": [
+      "PortalAdministration/css/demo/nifty-demo.css"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/bootbox/bootbox.min.js",
+    "inputFiles": [
+      "PortalAdministration/plugins/bootbox/bootbox.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/jquery-loading/jquery.loading.min.css",
+    "inputFiles": [
+      "PortalAdministration/plugins/jquery-loading/jquery.loading.css"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/WidgetsGallery/css/dx.common.min.css",
+    "inputFiles": [
+      "PortalAdministration/plugins/WidgetsGallery/css/dx.common.css"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/WidgetsGallery/css/dx.light.min.css",
+    "inputFiles": [
+      "PortalAdministration/plugins/WidgetsGallery/css/dx.light.css"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/bootstrap-datepicker/bootstrap-datepicker.min.css",
+    "inputFiles": [
+      "PortalAdministration/plugins/bootstrap-datepicker/bootstrap-datepicker.css"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/plugins/WidgetsGallery/js/dx.all.min.js",
+    "inputFiles": [
+      "PortalAdministration/plugins/WidgetsGallery/js/dx.all.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/Mst_itemgroup/pageMstItemGroup.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/Mst_itemgroup/pageMstItemGroup.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/Mst_itemgroup/pageMstItemGroupDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/Mst_itemgroup/pageMstItemGroupDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/js/parsley.min.js",
+    "inputFiles": [
+      "PortalAdministration/js/parsley.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/Mst_location/pageMst_locationDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/Mst_location/pageMst_locationDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/storeIssue/pageStoreIssueDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/storeIssue/pageStoreIssueDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/stockBalance/pageStockBalance.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/stockBalance/pageStockBalance.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/MaterialRequest/pageMaterialRequestDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/MaterialRequest/pageMaterialRequestDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/stockAdjustment/pageStockAdjustmentDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/stockAdjustment/pageStockAdjustmentDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/stockException/pageStockExceptionDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/stockException/pageStockExceptionDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/locationMove/pageLocationMoveDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/locationMove/pageLocationMoveDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/stockIn/pageStockInDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/stockIn/pageStockInDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/storeIssue/pageStoreIssue.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/storeIssue/pageStoreIssue.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/stockAdjustment/pageStockAdjustment.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/stockAdjustment/pageStockAdjustment.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/stockRequestBalance/pageStockRequestBalance.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/stockRequestBalance/pageStockRequestBalance.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/MaterialRequest/checkList.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/MaterialRequest/checkList.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstItem/checkList.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstItem/checkList.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/storeReceipt/pageStoreReceipt.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/storeReceipt/pageStoreReceipt.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/locationMove/pageLocationMove.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/locationMove/pageLocationMove.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstItem/checkDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstItem/checkDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstItem/pageMstItem.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstItem/pageMstItem.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstItem/pageMstItemDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstItem/pageMstItemDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/MaterialRequest/pageMaterialRequest.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/MaterialRequest/pageMaterialRequest.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/stockException/pageStockException.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/stockException/pageStockException.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstStation/page_MER_Station.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstStation/page_MER_Station.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstCountry/page_MER_Country.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstCountry/page_MER_Country.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstGeneric/pageEMRGenerics.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstGeneric/pageEMRGenerics.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleMaster/MstStockInsupplier/page_Mst_Supplier.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleMaster/MstStockInsupplier/page_Mst_Supplier.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/storeReceipt/pageStoreReceiptDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/storeReceipt/pageStoreReceiptDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstCustomer/pageMstCustomerDetail.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstCustomer/pageMstCustomerDetail.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstCustomer/pageMstCustomers.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstCustomer/pageMstCustomers.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstItem/BeforeModule/pageMstItem.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstItem/BeforeModule/pageMstItem.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleEMRMaster/MstCustomer/pageCustomerExcelImport.min.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleEMRMaster/MstCustomer/pageCustomerExcelImport.min.js"
+    ]
+  },
+  {
+    "outputFileName": "PortalAdministration/userInterfaces/moduleInventory/stockIn/pageStockInExcelImport.min.min.js",
+    "inputFiles": [
+      "PortalAdministration/userInterfaces/moduleInventory/stockIn/pageStockInExcelImport.min.js"
+    ]
+  }
+]

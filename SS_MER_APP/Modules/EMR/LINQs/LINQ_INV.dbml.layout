@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 48.875, 14.75" name="LINQ_INV">
+  <DataContextMoniker Name="/LINQ_INVDataContext" />
+  <nestedChildShapes>
+    <classShape Id="73406838-a5ce-4357-8ff2-e06c9951d293" absoluteBounds="17.5, 0.875, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_LocationMove" />
+      <nestedChildShapes>
+        <elementListCompartment Id="983e6cbb-d18a-4108-bbea-5e8535d2fdb8" absoluteBounds="17.515, 1.335, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c7ccbde8-3df9-42c4-a49d-7d2e98c2d3c3" absoluteBounds="26.125, 0.875, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_AdjustmentItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a9b8e510-7412-468c-9cbf-1ed1ebf97e79" absoluteBounds="26.14, 1.335, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="08c47208-c777-4e1e-bd53-53a6a0cf7820" absoluteBounds="0.5, 0.625, 2, 4.2708154296875">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_MR" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d480053e-b8fa-499e-a22d-a88d64077302" absoluteBounds="0.515, 1.085, 1.9700000000000002, 3.7108154296875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ab0f5fe5-8847-40b0-aef9-a1096c3dc7b5" absoluteBounds="0.5, 5, 2, 5.6169254557291657">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_MRVIew" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8d18e97d-3610-404b-91b0-7416cf08b021" absoluteBounds="0.515, 5.46, 1.9700000000000002, 5.0569254557291661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="35ea66b6-e1d3-4753-bb8a-c8e5b0f171c1" absoluteBounds="6.875, 0.875, 2, 4.6554182942708326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StoreIssueItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a416f84f-b1a0-433b-bc96-a2770968c7ad" absoluteBounds="6.89, 1.335, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ef948f65-fb8c-458c-a42f-86a47156b3de" absoluteBounds="2.625, 0.625, 2, 4.0785139973958326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_MRItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5e77387f-7775-46e7-be04-5f0ee7452230" absoluteBounds="2.64, 1.085, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="704cde4c-e1d3-4a37-bb8a-906977c6e9ce" absoluteBounds="21.75, 0.75, 2, 4.6554182942708326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StockFlow" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f1d74c6e-6650-45f7-830b-c5f4fd0a7ccc" absoluteBounds="21.765, 1.21, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4cadbd5c-ce7d-45f6-b84a-5712a6060348" absoluteBounds="4.75, 0.75, 2, 3.6939111328124996">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StoreIssue" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1c0a31e6-ba6b-4499-8fcc-92a6c60f15fb" absoluteBounds="4.765, 1.21, 1.9700000000000002, 3.1339111328125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="cb4a0b11-a677-449b-ad58-ed6c2d642155" absoluteBounds="4.75, 4.5, 2, 5.2323225911458326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StoreIssueView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4e01656d-94bd-44ee-8393-311420cb8b21" absoluteBounds="4.765, 4.96, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="32a75b08-9513-4f02-b711-3059412232c7" absoluteBounds="13.25, 0.875, 2, 4.0785139973958326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StockIn" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a135874c-15cd-44b0-9dd0-1c7b671ea586" absoluteBounds="13.265, 1.335, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5759c7d2-9895-4669-aca6-8d0ab1e98570" absoluteBounds="13.25, 5.125, 2, 5.6169254557291657">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StockInView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="af281a22-ba29-4a35-9fc1-805e658afcb5" absoluteBounds="13.265, 5.585, 1.9700000000000002, 5.0569254557291661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fb628a55-b721-4186-8e59-6efdc0496239" absoluteBounds="24, 1, 2, 2.9247054036458331">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_Adjustment" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c4c04c7f-a824-4307-99e3-4b233b8236d5" absoluteBounds="24.015, 1.46, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fdc00bb1-9e9d-4386-b0e5-304197d24156" absoluteBounds="24, 4.25, 2, 3.6939111328124996">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_AdjustmentView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="596942a7-d90f-4c16-a6c6-1debdb6854bb" absoluteBounds="24.015, 4.71, 1.9700000000000002, 3.1339111328125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4a1c5340-9691-4a27-a0ec-2633a9eee031" absoluteBounds="6.875, 5.75, 2, 8.6937483723958326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StoreIssueItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="bc02bd54-4801-42f5-beaf-49821bfdc3e8" absoluteBounds="6.89, 6.21, 1.9700000000000002, 8.1337483723958321" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e6524419-7caf-4047-86b1-a728e42ee3d9" absoluteBounds="2.625, 4.875, 2, 6.9630354817708326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_MRItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0bdd959b-735f-4180-b692-ba81c57e82d6" absoluteBounds="2.64, 5.335, 1.9700000000000002, 6.403035481770833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="191583df-c9c3-4c8b-8392-f7542b5320f2" absoluteBounds="15.375, 0.875, 2, 4.6554182942708326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StockInItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1d30d4aa-ce90-41ba-b39c-b617e50ce85f" absoluteBounds="15.39, 1.335, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5c2a7746-3f26-468f-8660-9104688dc046" absoluteBounds="28.5, 0.875, 2, 5.2323225911458326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StockRequest" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8e519095-ccdf-459c-bb78-a7fe8372e9c0" absoluteBounds="28.515, 1.335, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="79df479e-e414-4874-ae28-533c786d55d9" absoluteBounds="9, 0.875, 2, 4.4631168619791666">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StoreReceipt" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9e8e72fd-594b-4997-bd8c-5ab9d901aa06" absoluteBounds="9.015, 1.335, 1.9700000000000002, 3.903116861979167" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ffb66a65-c96b-48e4-874d-92612b1cef08" absoluteBounds="9, 5.625, 2, 5.8092268880208326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StoreReceiptView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a366d0f4-dd14-44d5-8a63-e7d07d8afc87" absoluteBounds="9.015, 6.085, 1.9700000000000002, 5.249226888020833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4bd447c1-141a-455b-b38f-8dd45e0edc88" absoluteBounds="30.75, 6, 2, 6.7707340494791657">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StockExceptionView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b9dc17a4-df10-44c8-bce1-411080b026ff" absoluteBounds="30.765, 6.46, 1.9700000000000002, 6.2107340494791661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0bf9264d-d4c9-4fa2-bc44-f3ebfc936d47" absoluteBounds="30.875, 0.875, 2, 5.0400211588541657">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StockException" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5e2165ea-e714-48cf-a045-ff5ecee1b9bc" absoluteBounds="30.89, 1.335, 1.9700000000000002, 4.4800211588541661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2df583da-9be8-4679-8197-c7fcf43297cb" absoluteBounds="15.375, 5.625, 2, 8.3091455078125">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StockInItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ed814f98-f307-420b-827e-91b98d946213" absoluteBounds="15.39, 6.085, 1.9700000000000002, 7.7491455078125009" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4e34b838-b0a0-4589-9b0e-f990b4344481" absoluteBounds="35.125, 0.875, 2, 3.6939111328124996">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_ExpireIn" />
+      <nestedChildShapes>
+        <elementListCompartment Id="63c81ced-f905-43b0-8662-b7efdcbd40f2" absoluteBounds="35.14, 1.335, 1.9700000000000002, 3.1339111328125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ce790a90-c5c8-498d-af62-ae6afd114863" absoluteBounds="37.25, 0.875, 2, 3.5016097005208326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_ExpireOut" />
+      <nestedChildShapes>
+        <elementListCompartment Id="dfb9906b-5e54-4064-9f40-6225ca27c48a" absoluteBounds="37.265, 1.335, 1.9700000000000002, 2.941609700520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="72ba17f9-2e59-464f-9d84-249763a401d4" absoluteBounds="35.125, 4.75, 2, 5.4246240234375">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_ExpireInView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0b54b5b5-c2ac-4e2b-a733-0b6b36e029e1" absoluteBounds="35.14, 5.21, 1.9700000000000002, 4.8646240234375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8fb00afe-6e31-49c9-9999-7292e864547a" absoluteBounds="37.25, 4.5, 2, 4.6554182942708326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_ExpireOutView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c6b2e3a7-2874-4c14-8cb5-ccf71b32c0a2" absoluteBounds="37.265, 4.96, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d4b8b174-a9ff-4224-9a90-e3e260cd4eff" absoluteBounds="19.625, 0.875, 2, 3.8862125651041666">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_LocationMoveItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6005ebec-dcc5-4f9c-92e8-2cb62c7a4e34" absoluteBounds="19.64, 1.335, 1.9700000000000002, 3.3262125651041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="86f2687a-6a91-4e4f-a2eb-c99fec1e7dd9" absoluteBounds="19.625, 4.875, 2, 6.9630354817708326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_LocationMoveItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fb7bfb5c-2a9a-48b0-a607-827364d4cb47" absoluteBounds="19.64, 5.335, 1.9700000000000002, 6.403035481770833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="18592aa4-f7a4-49b0-b4b5-ea5af24b5369" absoluteBounds="33, 0.875, 2, 4.0785139973958326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StockExceptionItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6ef54bef-2036-48fc-ac87-466ef2b70245" absoluteBounds="33.015, 1.335, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3f6bfddc-4ddf-4034-ad0e-98de1d6b2e87" absoluteBounds="33, 5.25, 2, 5.8092268880208326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StockExceptionItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6b1acbcb-d77d-4df9-b606-82337bf60d2f" absoluteBounds="33.015, 5.71, 1.9700000000000002, 5.249226888020833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d8a2339f-27de-491c-a7c3-9e01048bff78" absoluteBounds="26.125, 4.25, 2, 5.2323225911458326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_AdjustmentItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="bb8fda50-2295-4d7c-aece-837378c98e45" absoluteBounds="26.14, 4.71, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2720997e-1ec1-438a-bdc4-d85214cd024a" absoluteBounds="39.625, 0.875, 2, 3.5016097005208326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_Consignment" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6f72159d-cb61-40d9-91ed-a65d60b9c481" absoluteBounds="39.64, 1.335, 1.9700000000000002, 2.941609700520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="49b7459c-8d7b-46c6-927a-43ee6a38cc44" absoluteBounds="42, 5.375, 2, 5.4246240234375">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_ConsignmentItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c3748ebd-1cd6-4007-8676-837bd2594b41" absoluteBounds="42.015, 5.835, 1.9700000000000002, 4.8646240234375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="561a9c4e-d002-4383-93bc-004830973c66" absoluteBounds="39.625, 4.625, 2, 4.0785139973958326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_ConsignmentItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="da1557dd-0513-4f56-9cdb-fcc223551da5" absoluteBounds="39.64, 5.085, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7aa4edea-324c-4e82-ab53-3f85b560d4eb" absoluteBounds="11.125, 5, 2, 8.3091455078125">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StoreReceiptItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="11c5f9a5-61a3-4205-a6d8-6c39050760af" absoluteBounds="11.14, 5.46, 1.9700000000000002, 7.7491455078125009" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="54925136-c0f2-4f22-8fcb-4a5995428f44" absoluteBounds="42, 0.875, 2, 4.2708154296875">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_ConsignmentView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="76efe64a-c774-4bd0-a813-1d409b753bbe" absoluteBounds="42.015, 1.335, 1.9700000000000002, 3.7108154296875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="acf5295c-0bb1-4d10-95e4-13388dfaabf6" absoluteBounds="17.5, 4.375, 2, 5.2323225911458326">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_LocationMoveView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f9e69d96-3459-48c1-ab6b-0256bbf678ba" absoluteBounds="17.515, 4.835, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="23cba074-8bf5-4a34-bb36-f40a8395c434" absoluteBounds="11.875, 1.125, 2, 4.2708154296875">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INV_StoreReceiptItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="887a9bab-7caa-4ef4-9be9-8eaa752cc21b" absoluteBounds="11.89, 1.585, 1.9700000000000002, 3.7108154296875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4dcdc38b-74c4-420a-bca1-afaba0fb6f45" absoluteBounds="44.25, 0.625, 2, 10.424461263020833">
+      <DataClassMoniker Name="/LINQ_INVDataContext/Inv_StockReportView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="285b5fc0-48c8-4be1-8141-cb2860a50cf4" absoluteBounds="44.265, 1.085, 1.9700000000000002, 9.8644612630208321" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4be9cf37-2fc6-4b9e-af09-22034eef9594" absoluteBounds="46.625, 1.125, 2, 11.001365559895833">
+      <DataClassMoniker Name="/LINQ_INVDataContext/INventoryReport" />
+      <nestedChildShapes>
+        <elementListCompartment Id="41fbda55-0797-4698-925c-9d65e9a423f3" absoluteBounds="46.64, 1.585, 1.9700000000000002, 10.441365559895832" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

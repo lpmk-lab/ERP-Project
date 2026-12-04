@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 13" name="LINQ_Portal">
+  <DataContextMoniker Name="/LINQ_PortalDataContext" />
+  <nestedChildShapes>
+    <classShape Id="9dc7343a-15c0-41c4-b9c9-b7f37c92ac1a" absoluteBounds="0.5, 0.5, 2, 5.4246240234375">
+      <DataClassMoniker Name="/LINQ_PortalDataContext/Sys_User" />
+      <nestedChildShapes>
+        <elementListCompartment Id="aa98ad39-c521-4e6d-8398-a6e903d5860a" absoluteBounds="0.51500000000000057, 0.96, 1.9700000000000002, 4.8646240234375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8c78f4a1-05eb-4b11-9e6c-d9ec2eecb590" absoluteBounds="0.5, 6, 2, 6.7707340494791657">
+      <DataClassMoniker Name="/LINQ_PortalDataContext/Sys_UserView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4dc06496-4ca8-4aa4-abd4-bebdd2457ab9" absoluteBounds="0.51500000000000057, 6.46, 1.9700000000000002, 6.2107340494791661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="9684592a-aba5-4dc5-82c5-d4603a1a80e2" absoluteBounds="2.875, 0.5, 2, 2.7324039713541666">
+      <DataClassMoniker Name="/LINQ_PortalDataContext/POR_NewsImage" />
+      <nestedChildShapes>
+        <elementListCompartment Id="03c6428b-6ef1-4111-8567-7ca9f98e2c72" absoluteBounds="2.8899999999999997, 0.96, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="47770859-751e-4cc0-b8f8-35d27882a692" absoluteBounds="2.875, 3.375, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/LINQ_PortalDataContext/POR_NewsImageView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7e4e20ee-8231-470c-ac95-1b5db33e94e7" absoluteBounds="2.8900000000000006, 3.835, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7ab29bfa-e86e-400b-8b05-b79e61fd4c52" absoluteBounds="7.125, 0.5, 2, 2.7324039713541666">
+      <DataClassMoniker Name="/LINQ_PortalDataContext/POR_NewsGroup" />
+      <nestedChildShapes>
+        <elementListCompartment Id="20488392-f12e-4e50-a177-fd8b5ec67c94" absoluteBounds="7.1400000000000006, 0.96, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8a349e06-db97-4bfe-a99a-1467360c7112" absoluteBounds="5, 0.5, 2, 4.0785139973958326">
+      <DataClassMoniker Name="/LINQ_PortalDataContext/POR_New" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2a59709c-90f6-4a92-be28-35e5d1f9b8b3" absoluteBounds="5.015, 0.96, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0303b633-013d-4ee8-a3de-9c9409cb72f9" absoluteBounds="5, 4.75, 2, 4.6554182942708326">
+      <DataClassMoniker Name="/LINQ_PortalDataContext/POR_NewsView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a30313c2-f82f-4f1a-9b0c-9a8a5863b361" absoluteBounds="5.015, 5.21, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a0bbcb1d-bb31-47da-9389-dad2dfa067d4" absoluteBounds="7.125, 3.375, 2, 3.1170068359375">
+      <DataClassMoniker Name="/LINQ_PortalDataContext/POR_NewsGroupView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="96539126-6d45-407d-a46e-30d0235d893d" absoluteBounds="7.14, 3.835, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

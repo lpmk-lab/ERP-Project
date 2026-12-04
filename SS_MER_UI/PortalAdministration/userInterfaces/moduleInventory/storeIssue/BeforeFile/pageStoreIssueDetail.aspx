@@ -1,0 +1,476 @@
+﻿<%@ Page Title="" Language="C#" MasterPageFile="~/PortalAdministration/userInterfaces/moduleEMRMaster/master/FullFrameMaster_EMR.master" AutoEventWireup="true" CodeBehind="pageStoreIssueDetail.aspx.cs" Inherits=" SS_MER_UI.PortalAdministration.userInterfaces.moduleInventory.storeIssue.BeforeFile.pageStoreIssueDetail" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder_CSS" runat="server">
+    <link href='<%=ResolveUrl("../../../plugins/WidgetsGallery/css/dx.common.css")%>' rel="stylesheet" />
+    <link href='<%=ResolveUrl("../../../plugins/WidgetsGallery/css/dx.light.css")%>' rel="stylesheet" />
+    <style>
+        @media (max-width: 767.98px) {
+            .menucrumb {
+                padding-top: 0;
+            }
+        }
+
+
+        div#page-content2 {
+            margin-left: -10px;
+        }
+
+        div#tab-content {
+            /* margin-right: 9px; */
+            margin-left: 10px;
+            padding-right: 0px;
+        }
+
+        .dx-overlay-wrapper {
+            z-index: 17000 !important;
+        }
+
+        .btnAvsearch {
+            width: 75px;
+            /*margin-left: 10px;
+            margin-right: 10px;*/
+        }        
+        li.BredCrud {
+            font-size: large;
+            margin-right: -15px;
+            margin-left: -10px;
+        }
+    </style>
+</asp:Content>
+
+<asp:Content ID="Content8" ContentPlaceHolderID="ContentPlaceTitle" runat="server">
+    <li class="BredCrud"><a href="#">> </a></li>
+    <li><a href="#">Inventory </a></li>
+    <li class="BredCrud"><a href="#">> </a></li>
+       <li><a href="issue_list">Issue List </a></li>
+    <li  class="BredCrud"><a href="#">> </a></li>
+    <li><a href="#">Issue Detail Form </a></li>
+
+</asp:Content>
+
+<asp:Content ID="Content6" ContentPlaceHolderID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    <ol class="menucrumb">
+        <li>
+            <button style="display: block;" class="btn btn-success  btn-rounded  btn-labeled usercontrol_create" type="button" onclick="SaveIssue();return false;" id="save_btn"><i class="btn-label ion-checkmark"></i><span class="bold" data-translate="_save">Save</span></button></li>
+              
+             <li><button style="display: block;" data-dismiss="modal" class="btn btn-dark  btn-rounded  btn-labeled" type="button" onclick="UrlClose();return false;"><i class="btn-label ion-close"></i><span class="bold" data-translate="_close">Close</span></button></li>
+    </ol>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder_Header" runat="server">
+    <!--Page Title-->
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--End page title-->
+
+
+    <!--Breadcrumb-->
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--End breadcrumb-->
+
+</asp:Content>
+<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder_Body" runat="server">
+    <div id="page-content">
+        <div class="panel">           
+                <div class="tabs-container" id="tab-main">                  
+                    <div class="panel-body" id="panel_list_background">
+                        <form class="form-horizontal" id="Form_detail">
+                            <input type="hidden" id="tb_id" value="" />
+                            <div class="form-group">
+                            </div>
+                            <div class="form-group">
+                                <label for="tb_no" class="col-md-1 control-label" data-translate="IssueNo">Issue No</label>
+                                <div class="col-md-3">
+                                    <input type="text" class="form-control" id="tb_no" placeholder="Issue No" readonly>
+                                </div>                            
+                                <label for="dtp_issue_on" class="col-md-1 control-label" style="text-align: right">Issue On</label>
+                                <div class="col-md-3">
+                                    <div class="date" id="dtp_issue_on" style="width: 100%"></div>
+                                </div>
+                            </div>
+
+                              <div class="form-group">                              
+                                <label for="tb_mr_no" class="col-md-1 control-label" data-translate="MRNo" style="text-align: left">MR No</label>
+                                <div class="col-md-3">
+                                       <input type="hidden" class="form-control" id="tb_mr_id" ">
+                                    <input type="text" class="form-control" id="tb_mr_no" placeholder="MR No" readonly>
+                                </div>
+                                 <label for="tb_location" class="col-md-1 control-label Tools_Label" style="text-align: right" id="lbl_station">Station<span style="color: red">&nbsp;*</span></label>
+                                    <div class="col-md-3">
+                                        <div id="lookup_station">
+                                        </div>
+                                        <input type="text" id="hf_station_id" data-parsley-required-message='Please Fill Station ' style="display: none;" required>
+                                    </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="tb_location" class="col-md-1 control-label " id="lbl_location">Location<span style="color: red">&nbsp;*</span></label>
+                                <div class="col-md-3">
+                                    <div id="lookup_location">
+                                    </div>
+                                    <input type="text" id="hf_location_id" data-parsley-required-message='Please Fill Location ' style="display: none;" required>
+                                </div>
+                                <label for="tb_issue_by" class="col-md-1 control-label Tools_Label" id="lbl_issue_by" style="text-align: right">Issue By</label>
+                                <div class="col-md-3" id="the_issue_by_form">
+                                    <div id="lookup_issue_by"></div>
+                                    <input type="text" id="hf_issue_by_id">
+                                </div>
+                                <div id="div_issue_by_control_popup" style="display: none;">
+                                    <div class="btn-group ">
+                                        <button class="btn btn-primary" onclick="GoUserDetail();  return false;"><i class="ion-plus-round"></i>&nbsp;New</button>
+                                        <button class="btn btn-success"  onclick="Load_User_List(); return false;"><i class=" ion-refresh"></i>&nbsp;Refresh</button>
+                                    </div>
+                                </div>
+                                 <label for="lookup_status" class="col-md-1 control-label" data-translate="">Status</label>
+                                <div class="col-md-3">
+                                    <div id="lookup_status"></div>
+                                    <input type="text" id="hf_status_id">
+                                </div>                               
+                            </div>
+
+                            <div class="form-group">
+                                <label for="tb_remark" class="col-md-1 control-label" data-translate="Remark">Remark</label>
+                                <div class="col-md-11">
+                                    <textarea class="form-control" rows="1" id="tb_remark" placeholder="Enter Remark"></textarea>
+                                </div>
+                            </div>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        <div class="pannel" style="height: 560px;">
+           <div id="page-content2" class="col-md-4">
+                <div class="tab-content">
+                    <div id="tab_body-new_order_item" class="tab-pane fade active in">
+                        <div class="row" id="panel_list_background_New_order_Item">
+                            <div class="col-md-12">
+                                <div class="panel" style="padding: 10px;">
+                                    <div class="panel-body">
+                                        <div class="row">
+                                            <input type="hidden" id="tb_item_id" value="" />
+                                            <form class="form-horizontal" id="Form_detail2">                                                
+                                                <div class="form-group">
+                                                    <label for="tb_item" class="col-md-3 control-label" data-translate="Item" style="padding: 0px;">Trade</label>
+                                                    <div class="col-md-9">
+                                                        <div id="lookup_item_no">
+                                                        </div>
+                                                        <input type="text" id="hf_item_id" data-parsley-required-message='Please Fill Trade Name ' style="display: none;">
+                                                    </div>
+                                                </div>
+
+                                                <div class="form-group">
+                                                    <label for="hf_generic_name_id" class="col-md-3 control-label" data-translate="lbl_generic_name" style="padding: 0px;">Generic</label>
+                                                    <div class="col-md-9">
+                                                        <div class="itemgeneric_lookup" id="lookup_generic_name"></div>
+                                                        <input type="text" class="form-control" id="hf_generic_name_id" style="display: none;">
+                                                    </div>
+                                                </div>
+
+                                                <div class="form-group" id="warning" style="display: none;">
+                                                    <div class="alert alert-warning" role="alert" id="note">
+                                                    </div>
+                                                </div>
+
+                                                <div class="form-group">
+                                                    <label for="tb_unit" class="col-md-3 control-label" data-translate="Unit" style="padding: 0px;">Unit</label>
+                                                    <div class="col-md-9" id="the_itemgroup_form">
+                                                        <div id="lookup_itemunit"></div>
+                                                        <input type="text" class="form-control" id="hf_itemunit_id" style="display: none;">
+                                                    </div>
+                                                </div>
+
+                                                <div class="form-group">
+                                                    <label for="tb_req_qty" class="col-md-3 control-label" data-translate="qty" style="padding: 0px;">Remain</label>
+                                                   <div class="col-md-4">
+                                                        <input type="text" class="form-control" id="tb_req_qty" style="text-align: right" readOnly>
+                                                    </div>                                                    
+                                                </div>                                                                                                
+
+                                                <div class="form-group">
+                                                    <label for="tb_issue_qty" class="col-md-3 control-label" data-translate="qty" style="padding: 0px;">Issue</label>
+                                                    <div class="col-md-4">
+                                                            <div id="tb_issue_qty"></div>
+                                                    <input type="hidden" id="hf_qty_id">
+                                                    </div>
+                                                       <label for="tb_def_qty" class="col-md-1 control-label" data-translate="qty">x</label>
+                                                     <div class="col-md-4">
+                                                        <input type="text" class="form-control" id="tb_def_qty" placeholder="Default Qty" style="padding: 0px; padding-right:5px;text-align: right;" readonly>
+                                                      </div>                                                 
+                                                </div>
+                                                 
+                                            <div class="form-group">
+                                                <label for="tb_total_issue" class="col-md-3 control-label" data-translate="qty" style="padding:0px;">Total</label>
+                                                <div class="col-md-4">
+                                                    <input type="text" class="form-control" id="tb_total_issue" style="text-align: right"  readonly>
+                                                </div>                                                
+                                                     <label for="tb_balance" class="col-md-1 control-label" id="lbl_balance" style="color: red">...</label>
+                                            </div>
+
+                                                <div class="form-group" style="display:none;">
+                                                    <label for="tb_remark2" class="col-md-3 control-label" data-translate="remark" style="padding: 0px;">Remark</label>
+                                                    <div class="col-md-9">
+                                                        <textarea class="form-control" rows="3" id="tb_remark2" placeholder="Remark"></textarea>
+                                                    </div>
+                                                </div>
+                                                <div class="form-group">
+                                                    <label for="tb_note" class="col-md-3 control-label"></label>
+                                                    <div class="col-md-9">
+                                                        <small><span id="lbl_addon"></span></small>
+                                                        <br />
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-12" style="margin-left:10px;">                                                  
+                                                    <div class="col-md-4" >
+                                                        <button type="button" class="btn btn-success btn-block" onclick="Save_StoreIssue_item(); return false;" id="save_item_btn">Save</button>
+                                                    </div>                                                     
+                                                    <div class="col-md-4">
+                                                        <button type="button" class="btn btn-info btn-block" onclick="NewIssue_Item(); return false;" style="width:100%;">New</button>
+                                                    </div>
+                                                             <div class="col-md-4">
+                                                        <button type="button" class="btn btn-warning btn-block" onclick="Refresh_StoreIssue_item(); return false;" style="display:none" id="refresh_item_btn">ReFresh</button>
+                                                    </div>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="tab-content" class="col-md-8">
+                <div id="tab_body" class="tab-pane fade active in">
+                    <div class="row" id="panel_list_backgroundD">
+                        <div class="col-md-12">
+                              <div class="panel" style="padding-bottom:10px;">
+                                <div class="panel-body">
+                                    <div class="row">
+                                        <div class="col-md-12">
+                                            <div id="Item_Show_form">
+                                                <div class="dx-viewport demo-container">
+                                                    <div id="gridContainer" style="min-height:510px;max-height: 510px;"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+       <%--   Start:: Item Search Panel--%>
+    <div id="popup_item_search" style="display: none">
+        <div id="panel_list_background4"></div>
+        <div class="panel">
+            <div class="panel-body">
+                <div class="row">
+                    <div class="col-md-12">
+                        <form class="form-horizontal" onsubmit="return false;">
+                            <div class="form-group">
+                                <label for="tb_no" class="col-md-1 control-label" data-translate="ItemNo">Search</label>
+                                <div class="col-md-3">
+                                    <div class="form-control" id="tb_item_search"></div>
+                                </div>
+                                <label for="hf_status" class="col-md-1 control-label" data-translate="" style="display: none">Category </label>
+                                <div class="col-md-3" style="display:none">
+                                    <input type="hidden" id="hf_itemgrouptype">
+                                    <div id="lookup_itemgrouptype"></div>
+                                </div>
+                                <div class="col-md-1">
+                                    <button type="button" class="btn btn-success btn-block btnAvsearch" onclick="Load_search_item_List(); return false;">Search <i class="ion-search"></i></button>
+                                </div>
+                                <div class="col-md-1">
+                                    <button type="button" class="btn btn-info btn-block btnAvsearch" onclick="search_item_new(); return false;">New <i class="ion-plus"></i></button>
+                                </div>
+                                <div class="col-md-1">
+                                    <button type="button" class="btn btn-danger btn-block btnAvsearch" onclick="search_item_clear_value(); return false;">Clear  <i class="ion-close"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class=" demo-container" style="min-height: 300px;">
+                            <div id="gridContainer_ItemSearch"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <%--   End:: Item Search Panel--%>
+
+      <%--   Start:: Item Generic Search Panel--%>
+
+    <div id="popup_item_generic_search">
+        <div id="panel_list_background3"></div>
+        <div class="panel">
+            <div class="panel-body" id="item_generic_grid" style="display: none">
+                <div class="row">
+                    <div class="col-md-12">
+                        <form class="form-horizontal" onsubmit="return false;">
+                            <div class="form-group">
+                                <label for="tb_item_group" class="col-md-1 control-label" data-translate="ItemGeneric">Search</label>
+                                <div class="col-md-3">
+                                    <div class="form-control" id="tb_item_generic_search"></div>
+                                </div>
+                                <div class="col-md-1">
+                                    <button type="button" class="btn btn-success btn-block btnAvsearch" onclick="Load_search_item_generic_List(); return false;">Search <i class="ion-search"></i></button>
+                                </div>
+                                <div class="col-md-1">
+                                    <button type="button" class="btn btn-info btn-block btnAvsearch" onclick="search_item_generic_new(); return false;">New <i class="ion-plus"></i></button>
+                                </div>
+                                <div class="col-md-1">
+                                    <button type="button" class="btn btn-danger btn-block btnAvsearch" onclick="search_item_generic_clear_value(); return false;">Clear  <i class="ion-close"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class=" demo-container" style="min-height: 300px;">
+                            <div id="gridContainer_itemgenericSearch"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <%--   End:: Item Generic Search Panel--%>
+
+    <%--   Start:: Location Search Panel--%>
+    <div id="popup_location_search" style="display: none">
+        <div id="panel_list_background5"></div>
+        <div class="panel">
+            <div class="panel-body">
+                <div class="row">
+                    <div class="col-md-12">
+                        <form class="form-horizontal" onsubmit="return false;">
+                            <div class="form-group">
+                                <label for="tb_no" class="col-md-1 control-label" data-translate="">Search</label>
+                                <div class="col-md-3">
+                                    <div class="form-control" id="tb_location_search"></div>
+                                </div>                        
+                                <div class="col-md-1">
+                                    <button type="button" class="btn btn-success btn-block btnAvsearch" onclick="Load_search_location_List(); return false;">Search <i class="ion-search"></i></button>
+                                </div>
+                                <div class="col-md-1">
+                                    <button type="button" class="btn btn-info btn-block btnAvsearch" onclick="search_location_new(); return false;">New <i class="ion-plus"></i></button>
+                                </div>
+                                <div class="col-md-1">
+                                    <button type="button" class="btn btn-danger btn-block btnAvsearch" onclick="search_location_clear_value(); return false;">Clear  <i class="ion-close"></i></button>
+                                </div>
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class=" demo-container" style="min-height: 300px;">
+                            <div id="gridContainer_LocationSearch"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <%--   End:: Location Search Panel--%>
+
+        <%--   Start:: Station Search Panel--%>
+    <div id="popup_station_search" style="display: none">
+        <div id="panel_list_background6"></div>
+        <div class="panel">
+            <div class="panel-body">
+                <div class="row">
+                    <div class="col-md-12">
+                        <form class="form-horizontal" onsubmit="return false;">
+                            <div class="form-group">
+                                <label for="tb_no" class="col-md-1 control-label" data-translate="">Search</label>
+                                <div class="col-md-3">
+                                    <div class="form-control" id="tb_station_search"></div>
+                                </div>                        
+                                <div class="col-md-1">
+                                    <button type="button" class="btn btn-success btn-block btnAvsearch" onclick="Load_search_station_List(); return false;">Search <i class="ion-search"></i></button>
+                                </div>
+                                <div class="col-md-1">
+                                    <button type="button" class="btn btn-info btn-block btnAvsearch" onclick="search_station_new(); return false;">New <i class="ion-plus"></i></button>
+                                </div>
+                                <div class="col-md-1">
+                                    <button type="button" class="btn btn-danger btn-block btnAvsearch" onclick="search_station_clear_value(); return false;">Clear  <i class="ion-close"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class=" demo-container" style="min-height: 300px;">
+                            <div id="gridContainer_StationSearch"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <%--   End:: Station Search Panel--%>
+</asp:Content>
+<asp:Content ID="Content4" ContentPlaceHolderID="ContentPlaceHolder_JS" runat="server">
+    <script src='<%= ResolveUrl("../../../plugins/easyautocomplete/jquery.easy-autocomplete.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../moduleSystem/systemComment/controlComment.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../moduleSystem/systemApproval/controlApproval.min.js")%>'></script>
+    <script src='<%=ResolveUrl("../../../plugins/WidgetsGallery/js/jszip.min.js")%>'></script>
+    <script src='<%=ResolveUrl("../../../plugins/WidgetsGallery/js/dx.all.js")%>'></script>
+    <script src='<%=ResolveUrl("../../../js/parsley.min.js") %>'></script>
+    <script src='<%= ResolveUrl("pageStoreIssueDetail.min.js")%>'></script>
+</asp:Content>
+
+<asp:Content ID="Content5" ContentPlaceHolderID="cph_slider_general_bar" runat="server">
+    <div class="form-group" style="padding: 10px;">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="input-group mar-btm">
+                    <input type="text" placeholder="Type here..." class="form-control" id="tb_single_search">
+                    <span class="input-group-btn" style="padding-top: 1px;">
+                        <button class="btn btn-primary" type="button" id="btn_Research" onclick="do_single_search();return false;">Search</button>
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12">
+                <button style="display: block;" class="btn  btn-primary btn-block   btn-rounded btn-labeled " type="button" onclick="DeleteRecordConfirmation();return false;" id="delete_btn">
+                    <i class="btn-label ion-trash-b"></i><span class="bold" data-translate="_delete">Delete this record</span></button>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12">
+                <button style="display: block; margin-top: 10px" class="btn  btn-primary btn-block   btn-rounded btn-labeled " type="button" onclick="GoToLog();return false;">
+                    <i class="btn-label ion-clock"></i><span class="bold" data-translate="_delete">Data History</span></button>
+            </div>
+        </div>
+    </div>
+    
+        <div class="form-group">
+           <label for="tb_note" class="col-md-1 control-label"></label>
+                 <div class="col-md-10">
+                    <small><span id="lbl_created"></span></small>
+                     <br />
+                      <small><span id="lbl_modified"></span></small>
+                      <br />
+                 </div>
+          </div>
+</asp:Content>
+
+

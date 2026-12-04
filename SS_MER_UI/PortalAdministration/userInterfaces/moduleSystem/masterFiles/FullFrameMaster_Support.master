@@ -1,0 +1,54 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/PortalAdministration/userInterfaces/moduleSystem/masterFiles/FullFrameMaster.Master" AutoEventWireup="true" CodeBehind="FullFrameMaster_Support.master.cs" Inherits=" SS_MER_UI.PortalAdministration.userInterfaces.moduleSystem.masterFiles.FullFrameMaster_Support" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder_CSS" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_CSS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+
+<asp:Content ID="Content6" ContentPlaceHolderID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder_Header" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Header" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder_Body" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Body" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content4" ContentPlaceHolderID="ContentPlaceHolder_SliderMenu" runat="server">
+     
+    <li class="" id="menu_system">
+        <a href="#">
+            <i class="ion-stats-bars"></i>
+            <span class="menu-title">Support Module</span>
+            <i class="arrow"></i>
+        </a>
+        <!--Submenu-->
+        <ul class="collapse" id="menu_system_group">
+             <li id="menu_support"><a href="support"><span data-translate="">Support</span></a></li>
+            <li id="menu_activityType"><a href="activityType"><span data-translate="">Activity Type</span></a></li>
+            <li id="menu_projects"><a href="projects"><span data-translate="">Project</span></a></li>
+             <li id="menu_knowledge"><a href="knowledge"><span data-translate="">KnowledgeBase</span></a></li>
+              <li id="menu_knowledge_group"><a href="knowledge_group"><span data-translate="">KnowledgeBase Group</span></a></li>
+         
+            <li class="list-divider"></li>
+
+        </ul>
+
+
+
+    </li> 
+    
+            
+</asp:Content>
+<asp:Content ID="Content5" ContentPlaceHolderID="ContentPlaceHolder_JS" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_JS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+
+<asp:Content ID="Content7" ContentPlaceHolderID="cph_slider_general_bar" runat="server">
+    <asp:ContentPlaceHolder ID="cph_slider_general_bar" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>

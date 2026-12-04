@@ -1,0 +1,58 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/PortalAdministration/userInterfaces/moduleSystem/masterFiles/FullFrameMaster.Master" AutoEventWireup="true" CodeBehind="FullFrameMaster_System.master.cs" Inherits=" SS_MER_UI.PortalAdministration.userInterfaces.moduleSystem.masterFiles.FullFrameMaster_System" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder_CSS" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_CSS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+
+<asp:Content ID="Content6" ContentPlaceHolderID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder_Header" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Header" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder_Body" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Body" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content4" ContentPlaceHolderID="ContentPlaceHolder_SliderMenu" runat="server">
+     
+    <li class="" id="menu_system">
+        <a href="#">
+            <i class="ion-stats-bars"></i>
+            <span class="menu-title">SYSTEM Module</span>
+            <i class="arrow"></i>
+        </a>
+        <!--Submenu-->
+        <ul class="collapse" id="menu_system_group">
+
+           <li id="menu_system_program"><a href="sysprograms"><span data-translate="">Program</span></a></li>
+           <li id="menu_system_user"><a href="sysusers"><span data-translate="">User</span></a></li>
+           <%-- <li id="menu_system1_setting"><a href="syssetting"><span data-translate="">Setting</span></a></li>--%>
+            <%--<li id="menu_system_company"><a href="syscompany"><span data-translate="">Company</span></a></li>--%>
+            <li id="menu_system_runningNo"><a href="sysrunningNos"><span data-translate="">Running No</span></a></li>
+            <li id="menu_system_menu"><a href="sysmenu_list"><span data-translate="">User Menu</span></a></li>
+           <%-- <li id="menu_emailTemp"><a href="email_templates"><span data-translate="">Email Template</span></a></li>--%>
+           <%-- <li id="menu_programGroup"><a href="programGroups"><span data-translate="">program Group</span></a></li>--%>
+             <li id="menu_user_role"><a href="roles"><span data-translate="">User Role</span></a></li>
+        <%--    <li id="menu_position"><a href="position"><span data-translate="">Position</span></a></li>--%>
+         <%--   <li id="menu_changepassword"><a href="changepassword"><span data-translate="">Change Password</span></a></li>--%>
+        
+        </ul>
+
+
+
+    </li> 
+    
+            
+</asp:Content>
+<asp:Content ID="Content5" ContentPlaceHolderID="ContentPlaceHolder_JS" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_JS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content7" ContentPlaceHolderID="cph_slider_general_bar" runat="server">
+    <asp:ContentPlaceHolder ID="cph_slider_general_bar" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>

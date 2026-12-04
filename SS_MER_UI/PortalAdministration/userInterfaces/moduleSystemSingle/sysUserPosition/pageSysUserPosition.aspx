@@ -1,0 +1,83 @@
+﻿<%@ Page Title="" Language="C#" MasterPageFile="~/PortalAdministration/userInterfaces/moduleSystem/masterFiles/FullFrameMaster_System.master" AutoEventWireup="true" CodeBehind="pageSysUserPosition.aspx.cs" Inherits=" SS_MER_UI.PortalAdministration.userInterfaces.moduleSystemSingle.sysUserPosition.pageSysUserPosition" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder_CSS" runat="server">
+     <link href='<%=ResolveUrl("../../../plugins/WidgetsGallery/css/dx.common.css")%>' rel="stylesheet" />
+    <link href='<%=ResolveUrl("../../../plugins/WidgetsGallery/css/dx.light.css")%>' rel="stylesheet" />
+    
+    <style>
+        .customClass {
+            height: 300px !important;
+        }
+    </style>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder_TopLeftMenu" runat="server">
+     <ol class="menucrumb">
+        <li>
+            <button style="display: block;" class="btn btn-dark  btn-rounded  btn-labeled usercontrol_create" type="button" onclick="NewPosition();return false;">
+                <i class="btn-label ion-plus-round"></i>
+                <span class="bold">New</span></button>
+        </li>
+        <li>
+            <button class="btn  btn-dark   btn-rounded  btn-labeled" type="button" style="display: block;" onclick="Refresh();return false;"><i class="btn-label ion-refresh"></i><span class="bold" data-translate="_reflesh">Refresh</span></button></li>
+    </ol>
+</asp:Content>
+<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder_Header" runat="server">
+    <!--Page Title-->
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <div id="page-title">
+        <h1 class="page-header text-overflow"><i class="ti-direction-alt"></i>&nbsp;Positions</h1>
+    </div>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--End page title-->
+
+
+    <!--Breadcrumb-->
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <ol class="breadcrumb">
+        <li><a href="#"><i class="demo-pli-home"></i></a></li>
+        <li><a href="#">Positions</a></li>
+       <li class="active">Position List</li>
+        
+
+    </ol>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--End breadcrumb-->
+</asp:Content>
+<asp:Content ID="Content4" ContentPlaceHolderID="ContentPlaceHolder_Body" runat="server">
+     <div id="page-content">
+
+        <div class="panel" style="padding-top: 15px;">
+            <%--   <div class="panel-body">--%>
+            <div class="panel">
+
+                <div class="panel-body">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="dx-viewport demo-container" id="panel_list_background" style="min-height: 300px;">
+                                <div id="gridContainer"></div>
+                                <div class="options">
+
+                                    <div class="option">
+                                        <div id="autoExpand"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                     
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+         </div>
+</asp:Content>
+<asp:Content ID="Content5" ContentPlaceHolderID="ContentPlaceHolder_JS" runat="server">
+       <script src='<%=ResolveUrl("../../../plugins/WidgetsGallery/js/jszip.min.js")%>'></script>
+    <script src='<%=ResolveUrl("../../../plugins/WidgetsGallery/js/dx.all.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../plugins/backDetect/jquery.backDetect.js")%>'></script>
+    <script src='<%= ResolveUrl("pageSysUserPosition.js")%>'></script>
+
+</asp:Content>
+<asp:Content ID="Content6" ContentPlaceHolderID="cph_slider_general_bar" runat="server">
+</asp:Content>

@@ -1,0 +1,411 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/PortalAdministration/userInterfaces/moduleSystem/masterFiles/FullFrameMaster.Master" AutoEventWireup="true" CodeBehind="FullFrameMaster_EMR.master.cs" Inherits="SS_CheckIn_UI.PortalAdministration.userInterfaces.moduleEMRMaster.master.FullFrameMaster_EMR" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder_CSS" runat="server">
+     <asp:ContentPlaceHolder ID="ContentPlaceHolder_CSS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder_TopLeftMenu" runat="server">
+      <asp:ContentPlaceHolder ID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+ 
+<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder_Header" runat="server">
+     <asp:ContentPlaceHolder ID="ContentPlaceHolder_Header" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content4" ContentPlaceHolderID="ContentPlaceHolder_Body" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Body" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content5" ContentPlaceHolderID="cph_slider_general_bar" runat="server">
+      <asp:ContentPlaceHolder ID="cph_slider_general_bar" runat="server">
+    </asp:ContentPlaceHolder>
+
+</asp:Content>
+
+
+<asp:Content ID="Content9" ContentPlaceHolderID="ContentPlaceHolder_headLogo" runat="server">
+     <img src='<%= ResolveUrl("../../../img/platform/armo.png")%>' alt="Armo" style="height: 45px; margin-top: 8px; margin-left: 10px;" class="brand-icon img-responsive">
+                            <div class="brand-title">
+                                <span class="brand-text ">Armo</span>
+                            </div>
+    </asp:Content>
+
+
+<asp:Content ID="Content8" ContentPlaceHolderID="ContentPlaceHolder_top_menu" runat="server">
+      <li class="dropdown">
+                                <a href="#" data-toggle="dropdown" class="dropdown-toggle" id="nav_maintenance_cms">CMS
+                                </a>
+                                <div class="dropdown-menu scrollable-menu dropdown-menu-md">
+                                    <ul class="head-list">
+
+                                        <li>
+                                            <a class="media" href="market">
+                                                <div class="media-left">
+                                                    <i class="iconify" data-icon="raphael:cart" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Market</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                            <li>
+                                            <a class="media" href="category">
+                                                <div class="media-left">
+                                                    <i class="iconify" data-icon="raphael:diagram" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Category</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                            <li>
+                                            <a class="media" href="price">
+                                                <div class="media-left">
+                                                    <i class="iconify" data-icon="raphael:checked" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Price</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="media" href="prize_list">
+                                                <div class="media-left">
+                                                    <i  class="iconify" data-icon="raphael:star2" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Prize</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="survey_list">
+                                                <div class="media-left">
+                                                    <i  class="iconify" data-icon="raphael:notebook" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Survey</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="media" href="surveyAnswer_list">
+                                                <div class="media-left">
+                                                    <i class="iconify" data-icon="raphael:page" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Survey Answer</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+
+                                            <li>
+                                            <a class="media" href="units">
+                                                <div class="media-left">
+                                                    <i class="iconify" data-icon="raphael:dollar" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Unit</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                          <li>
+                                            <a class="media" href="commodities">
+                                                <div class="media-left">
+                                                    <i class="iconify" data-icon="raphael:package" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Commodity</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="divider" style="border-bottom: 1px solid rgba(0, 0, 0, 0.07); margin: 8px 0; background-color: transparent"></li>
+                                            <li>
+                                            <a class="media" href="news_category">
+                                                <div class="media-left">
+                                                    <i class="iconify" data-icon="raphael:newwindow" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">News Category</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                      
+                                            <li>
+                                            <a class="media" href="news_list">
+                                                <div class="media-left">
+                                                    <i class="iconify" data-icon="raphael:cloudy" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">News </p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                         <li>
+                                            <a class="media" href="faqs">
+                                                <div class="media-left">
+                                                    <i class="iconify" data-icon="raphael:chat" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">FAQs</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                         <li>
+                                            <a class="media" href="ads">
+                                                <div class="media-left">
+                                                    <i class="iconify" data-icon="raphael:arrowright" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Ads</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="media" href="notification">
+                                                <div class="media-left">
+                                                    <i class="iconify" data-icon="raphael:bell" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Notification</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="media" href="question_list">
+                                                <div class="media-left">
+                                                    <i class="iconify" data-icon="bi:patch-question-fll" style="color:#0AA344"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Question</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+
+                                </div>
+                            </li>
+    <%--...................EndCMS.......................--%>
+      <li class="dropdown">
+        <a href="#" data-toggle="dropdown" class="dropdown-toggle" id="nav_maintenance">Order
+        </a>
+       
+        <div class="dropdown-menu scrollable-menu dropdown-menu-md">
+            <ul class="head-list">
+
+                <li>
+                    <a class="media" href="mst_items">
+                        <div class="media-left">
+                            <i class="iconify" data-icon="vaadin:package" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">Item</p>
+
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a class="media" href="itemGroup">
+                        <div class="media-left">
+                            <i class="iconify" data-icon="vaadin:records" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">Item Group</p>
+
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a class="media" href="mst_brands">
+                        <div class="media-left">
+                            <i class="iconify" data-icon="vaadin:bookmark" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">Brand</p>
+
+                        </div>
+                    </a>
+                </li>
+                   <li>
+                    <a class="media" href="mst_car">
+                        <div class="media-left">
+                            <i class="iconify" data-icon="vaadin:automation" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">Vehicle</p>
+
+                        </div>
+                    </a>
+                </li>
+                    <li>
+                    <a class="media" href="township_list">
+                        <div class="media-left">
+                            <i class="iconify" data-icon="vaadin:institution" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">Township</p>
+
+                        </div>
+                    </a>
+                </li>
+                  <li>
+                    <a class="media" href="city_list">
+                        <div class="media-left">
+                            <i class="iconify" data-icon="vaadin:home-o" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">City</p>
+
+                        </div>
+                    </a>
+                </li>
+                       <li>
+                    <a class="media" href="country_list">
+                        <div class="media-left">
+                            <i class="iconify" data-icon="vaadin:flag-o" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">Country</p>
+
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    
+                    <a class="media" href="customer_list">
+                        <div class="media-left">
+                            <i class="iconify" data-icon="vaadin:clipboard-user" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">Customer</p>
+
+                        </div>
+                    </a>
+                </li>
+            
+                <li class="divider" style="border-bottom: 1px solid rgba(0, 0, 0, 0.07); margin: 8px 0; background-color: transparent"></li>
+                  <li>
+
+                    <a class="media" href="leader_list">
+                        <div class="media-left">
+                            <i class="iconify" data-icon="vaadin:nurse" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">Leader</p>
+
+                        </div>
+                    </a>
+                    </li>
+                <li>
+                    <a class="media" href="saleperson_list">
+                        <div class="media-left">
+                            <i class="iconify" data-icon="vaadin:user" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">Sale Person</p>
+
+                        </div>
+                    </a>
+                </li>
+
+                <li>
+                    <a class="media" href="order_list">
+                        <div class="media-left">
+                          
+                            <i class="iconify" data-icon="vaadin:area-select" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">Sale Order</p>
+
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    
+                    <a class="media" href="faqs">
+                        <div class="media-left">
+                            <i class="iconify" data-icon="vaadin:file-text-o" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">Sale Invoice</p>
+
+                        </div>
+                    </a>
+                </li>
+                   <li>
+                    <a class="media" href="warehouse">
+                        <div class="media-left">
+                            <i class="iconify" data-icon="vaadin:storage" style="color: #0AA344"></i>
+                        </div>
+                        <div class="media-body">
+                            <p class="mar-no text-nowrap text-main text-semibold">Warehouse</p>
+
+                        </div>
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+    </li>          
+                       
+    </asp:Content>
+<asp:Content ID="Content6" ContentPlaceHolderID="ContentPlaceHolder_SliderMenu" runat="server">
+     <li class="" id="menu_schmage">
+        <a href="#">
+            <i class="ion-stats-bars"></i>
+            <span class="menu-title">CMS</span>
+            <i class="arrow"></i>
+        </a>
+        <!--Submenu-->
+        <ul class="collapse" id="menu_schmage_group">
+            
+              <li class="list-divider"></li> 
+
+            <li id="menu_market"><a href="market"><span data-translate="">Market</span></a></li>
+                  <li id="menu_category"><a href="category"><span data-translate="">Category</span></a></li>
+                 <li id="menu_price"><a href="price"><span data-translate="">Price</span></a></li>
+                 <li id="menu_prize"><a href="prize_list"><span data-translate="">Prize</span></a></li>
+                 <li id="menu_survey"><a href="survey_list"><span data-translate="">Survey</span></a></li>
+                 <li id="menu_surveyAnswer"><a href="surveyAnswer_list"><span data-translate="">Survey Answer</span></a></li>
+                <li id="menu_unit"><a href="units"><span data-translate="">Unit</span></a></li>
+                <li id="menu_commodity"><a href="commodities"><span data-translate="">Commodity</span></a></li>
+          
+             <li class="list-divider"></li> 
+                <li id="menu_news_category"><a href="news_category"><span data-translate="">News Category</span></a></li>
+               <li id="menu_news"><a href="news_list"><span data-translate="">News</span></a></li>
+             <li id="menu_faq"><a href="faqs"><span data-translate="">FAQs</span></a></li>
+             <li id="menu_ads"><a href="ads"><span data-translate="">Ads</span></a></li>
+            <li id="menu_notification"><a href="notification"><span data-translate="">Notification</span></a></li>
+            <li id="menu_question"><a href="question_list"><span data-translate="">Question</span></a></li>
+        </ul>
+
+
+
+    </li>
+</asp:Content>
+<asp:Content ID="Content7" ContentPlaceHolderID="ContentPlaceHolder_JS" runat="server">
+     <asp:ContentPlaceHolder ID="ContentPlaceHolder_JS" runat="server">
+         
+          <script src='<%= ResolveUrl("FullFrameMaster_Armo.js")%>'></script>
+    </asp:ContentPlaceHolder>
+</asp:Content>

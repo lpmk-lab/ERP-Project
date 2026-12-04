@@ -1,0 +1,228 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 42.75, 27.375" name="LINQ_Billing">
+  <DataContextMoniker Name="/LINQ_BillingDataContext" />
+  <nestedChildShapes>
+    <classShape Id="283bc9a2-b07c-4571-b3d6-5c66307fd843" absoluteBounds="9.25, 4.125, 2, 4.4631168619791666">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_PaymentView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e9fd17b4-4b4b-45ad-b26d-34b04f5832fa" absoluteBounds="9.265, 4.585, 1.9700000000000002, 3.903116861979167" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="746746cb-0ebe-4658-ae7c-723d49af6bcd" absoluteBounds="9.25, 0.5, 2, 3.5016097005208326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_Payment" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3650d387-0ba6-40d1-9797-34d0b5a10747" absoluteBounds="9.265, 0.96, 1.9700000000000002, 2.941609700520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="6d4364a3-4dd5-4f94-9792-c883f6ac7485" absoluteBounds="0.5, 0.5, 2, 4.0785139973958326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_Order" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ca743db0-201f-4dcb-9466-cc238e6bd340" absoluteBounds="0.51500000000000012, 0.96, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="679b9a8e-3561-46b4-ba80-b89b5088753d" absoluteBounds="2.75, 0.5, 2, 5.2323225911458326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_OrderItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ac361182-f1c4-4776-b8de-0fcccbcf7229" absoluteBounds="2.765, 0.96, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5cab081a-7d7b-47b3-a365-a5fae569bc10" absoluteBounds="0.5, 4.75, 2, 6.1938297526041657">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_OrderView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="43cfe347-f201-4470-b4b9-7a5ecff1f394" absoluteBounds="0.51500000000000012, 5.21, 1.9700000000000002, 5.6338297526041661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b149f835-c041-4d5e-9f00-15995d514fd3" absoluteBounds="2.75, 5.875, 2, 7.9245426432291648">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_OrderItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3a79e400-d79c-41a5-965d-d3f02695a170" absoluteBounds="2.765, 6.335, 1.9700000000000002, 7.3645426432291661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="9c6ceb48-f280-4776-9ecb-62534255a46b" absoluteBounds="19.875, 0.5, 2, 3.5016097005208326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_OTService" />
+      <nestedChildShapes>
+        <elementListCompartment Id="76b3bd60-7192-40b9-aced-0caf4d811021" absoluteBounds="19.89, 0.96, 1.9700000000000002, 2.941609700520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2bc44fe9-2852-4a96-839d-6752b017f682" absoluteBounds="19.875, 4.125, 2, 5.8092268880208326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_OTServicesView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e7ad03f1-9b39-47ee-ad23-ce11665f3d80" absoluteBounds="19.89, 4.585, 1.9700000000000002, 5.249226888020833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="df7e2360-5f4b-4337-bd2b-074b8bc36d32" absoluteBounds="22.125, 0.5, 2, 5.4246240234375">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_OTItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2fe1197b-a29e-4aa0-b440-f65fb447f53f" absoluteBounds="22.14, 0.96, 1.9700000000000002, 4.8646240234375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a6193df7-0dca-471a-af2c-9d2b19a03d09" absoluteBounds="22.125, 6.125, 2, 8.5014469401041666">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_OTItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d2080e25-ccb8-4942-b5a4-aeed0c1a911a" absoluteBounds="22.14, 6.585, 1.9700000000000002, 7.941446940104167" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fa2013ed-039b-415e-a4a9-ed72c8e73996" absoluteBounds="31.25, 2.125, 2, 3.5016097005208326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_LabResult" />
+      <nestedChildShapes>
+        <elementListCompartment Id="cae134ed-3332-4494-99c5-013202a4e3d7" absoluteBounds="31.265, 2.585, 1.9700000000000002, 2.941609700520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d991779f-632a-4ca0-b374-971a1173e30d" absoluteBounds="32, 5.875, 2, 9.4629541015625">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_LabResultView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ad4e46f2-42da-4c99-9ddc-ef6c74972364" absoluteBounds="32.015, 6.335, 1.9700000000000002, 8.9029541015625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7eff09a8-869c-4dbc-8bfe-5907ac9c482d" absoluteBounds="26.75, 7.25, 2, 9.2706526692708326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_InPatientItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="36c9ed1b-ae15-490c-8da6-734af7153a11" absoluteBounds="26.765, 7.71, 1.9700000000000002, 8.7106526692708321" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="67567021-7bb1-4807-bb99-0988fdfcceb8" absoluteBounds="26.625, 1, 2, 6.0015283203125">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_InPatientItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c948c757-1b31-4676-b6d9-4e7b24967877" absoluteBounds="26.64, 1.46, 1.9700000000000002, 5.4415283203125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="545385ea-30c8-4f22-995b-7754143e7881" absoluteBounds="15.625, 0.75, 2, 6.0015283203125">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_ClinicItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="834c7edb-cd7d-4958-a741-b3b6b4bb1728" absoluteBounds="15.64, 1.21, 1.9700000000000002, 5.4415283203125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5df81c40-c9cd-4fad-a35c-a396b8794aa0" absoluteBounds="13.5, 0.75, 2, 4.6554182942708326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_ClinicService" />
+      <nestedChildShapes>
+        <elementListCompartment Id="21aa778a-f034-46bc-be94-375b28a07be6" absoluteBounds="13.515, 1.21, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="183d7c3b-9a15-4c1a-803c-c1f19de3c81a" absoluteBounds="28.875, 1.125, 2, 4.6554182942708326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_InPatientService" />
+      <nestedChildShapes>
+        <elementListCompartment Id="daaaf8b2-d7e9-471f-a1f9-8b77c44b7ca5" absoluteBounds="28.89, 1.585, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a3dcd215-cd1d-4122-b3db-25478b727d2e" absoluteBounds="29.125, 6, 2, 7.9245426432291648">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_InPatientServiceView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="83ae7673-2c7e-4861-ab9d-eb6020a64297" absoluteBounds="29.14, 6.46, 1.9700000000000002, 7.3645426432291661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="6780dabb-2f9b-46cf-9c7c-df2f1bdc100a" absoluteBounds="13.5, 5.5, 2, 8.1168440755208326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_ClinicServicesView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="711257e8-c9c0-4299-8327-671ad3a89a47" absoluteBounds="13.515, 5.96, 1.9700000000000002, 7.556844075520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="43efa4f6-373b-4547-80e1-6d3281584cfd" absoluteBounds="15.625, 6.875, 2, 9.8475569661458326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_ClinicItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4d2a1a79-2e70-4c68-848c-44fa6d57467a" absoluteBounds="15.64, 7.335, 1.9700000000000002, 9.2875569661458321" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="50484c5e-9e62-4558-bc61-8888d3127017" absoluteBounds="17.75, 0.875, 2, 5.2323225911458326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_OT" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a19b9e40-ff12-4b28-a537-6ce9ad62d882" absoluteBounds="17.765, 1.335, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bfd49f67-b3c5-47ef-a2cb-378c825864c8" absoluteBounds="17.75, 6.25, 2, 7.5399397786458326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_OTView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b3ec681e-218a-4de8-ad78-f686052ca31a" absoluteBounds="17.765, 6.71, 1.9700000000000002, 6.979939778645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="081812f7-b9e5-4c4d-b1fd-affcf3b654c3" absoluteBounds="11.375, 0.5, 2, 5.8092268880208326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_Clinic" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f112c953-c76d-4499-aa63-e697937cb8dd" absoluteBounds="11.39, 0.96, 1.9700000000000002, 5.249226888020833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b2db0f4d-960f-416c-9e2d-8c067a3ccafb" absoluteBounds="11.375, 6.375, 2, 8.5014469401041666">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_ClinicView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1015f310-03cf-469d-b9b6-64b3d6e2501c" absoluteBounds="11.39, 6.835, 1.9700000000000002, 7.941446940104167" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="82fb9202-23d0-44d0-b0ec-c4d28b5c9c0f" absoluteBounds="24.375, 0.625, 2, 6.0015283203125">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_InPatient" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b5b306ab-7c82-4251-b4ea-ddb489b028d5" absoluteBounds="24.39, 1.085, 1.9700000000000002, 5.4415283203125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c7f9d892-ebd3-4cb7-9e05-d8dc911251a3" absoluteBounds="24.5, 6.875, 2, 9.0783512369791648">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_InPatientView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="60ee5e8b-cd45-44b3-bea4-0b334ec8a821" absoluteBounds="24.515, 7.335, 1.9700000000000002, 8.5183512369791661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8308ba80-8011-4bc9-bcbd-8c9fbc531113" absoluteBounds="4.625, 12.25, 2, 14.847394205729165">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_InvoiceView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0c87ee56-ea09-4e27-8217-56119122bf41" absoluteBounds="4.64, 12.71, 1.9700000000000002, 14.287394205729166" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="34f3ecb3-3106-4b2a-83ee-6efc41f032a2" absoluteBounds="5, 8.5, 2, 9.6552555338541648">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_Invoice" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e2849f8b-31a5-49ce-b11e-019645492bbb" absoluteBounds="5.015, 8.96, 1.9700000000000002, 9.0952555338541661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b7c6c1f5-02c9-4db5-809a-16a7ec50b824" absoluteBounds="4.875, 0.625, 2, 3.6939111328124996">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_InvoiceLuckyDraw" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4d29ed8d-15eb-421b-8a25-03f19be82999" absoluteBounds="4.89, 1.085, 1.9700000000000002, 3.1339111328125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f37919f4-69a7-4640-8d0e-91bfde55e181" absoluteBounds="7.375, 8.375, 2, 5.0400211588541657">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_InvoiceLuckyDrawView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6a8a1d0d-2c56-4ef4-8047-644504c81119" absoluteBounds="7.39, 8.835, 1.9700000000000002, 4.4800211588541661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="682ce0a8-38a4-46ee-8444-eb5ffbe7ccdd" absoluteBounds="34.375, 2.25, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/LuckCollect" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b127731e-1366-4d11-82c6-bf54b5604868" absoluteBounds="34.39, 2.71, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3fc4e4b1-7b77-4aa0-a4a6-058ec75e0d29" absoluteBounds="40.5, 2.625, 2, 2.9247054036458331">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/StockLedger" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2946e2dc-fd33-4e63-ad19-26c20fe2bbf1" absoluteBounds="40.515, 3.085, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c0084b1c-e24c-44fe-bc2c-7c30072a781c" absoluteBounds="39.75, 5.875, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/InvoiceItemCost" />
+      <nestedChildShapes>
+        <elementListCompartment Id="dcfbc337-a874-492d-9f9e-b2cde6bd8a99" absoluteBounds="39.765, 6.335, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="802d6fd3-652c-455c-8bdd-097b68b29593" absoluteBounds="34.625, 6.125, 2, 4.0785139973958326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/LuckCollectView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="694deb80-65a8-41bc-a3d1-c164cbd68da6" absoluteBounds="34.64, 6.585, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3ef9303c-c1c4-4c61-b1a6-e90b7f4584f4" absoluteBounds="7.125, 0.5, 2, 7.1553369140625">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_InvoiceItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f5b9d89a-7757-45f9-bfd8-f49a1a4ffffb" absoluteBounds="7.1400000000000006, 0.96, 1.9700000000000002, 6.5953369140625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="685c7c5e-4acd-4ba1-8e18-46aec9a83981" absoluteBounds="5.125, 4.5, 2, 11.385968424479165">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/EMR_InvoiceItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9faa216c-949f-4189-8173-b1bc29982112" absoluteBounds="5.14, 4.96, 1.9700000000000002, 10.825968424479166" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f8c2930a-49d1-4225-84d8-972a7fe3de9d" absoluteBounds="36.875, 2.375, 2, 5.2323225911458326">
+      <DataClassMoniker Name="/LINQ_BillingDataContext/LuckCollectItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8a1bbc54-1557-4b4a-aefc-8103e2b1cb5a" absoluteBounds="36.89, 2.835, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 29.125, 17.875" name="LINQ_Finance">
+  <DataContextMoniker Name="/LINQ_FinanceDataContext" />
+  <nestedChildShapes>
+    <classShape Id="a89b2ff3-973e-410f-8c5b-5876bdd31b53" absoluteBounds="0.5, 0.5, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_ExpenseSession" />
+      <nestedChildShapes>
+        <elementListCompartment Id="bbbd2c0e-e9e4-4a9c-88b0-4500526991c9" absoluteBounds="0.51499999999999968, 0.96, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1e352e6e-b5a4-494c-9b14-a9524873fa27" absoluteBounds="0.5, 4, 2, 3.6939111328124996">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_ExpenseSessionView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="135af61d-5aa3-4314-855f-f8d5a12efef6" absoluteBounds="0.515, 4.46, 1.9700000000000002, 3.1339111328125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0b194df2-c5cb-4622-a0fd-280c55a4ad88" absoluteBounds="2.625, 0.5, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_IncomeSession" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8ecd97e3-a3b1-4e2d-b25c-d1c4a2f5aae6" absoluteBounds="2.6400000000000006, 0.96, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2cd44b67-2872-4db5-8d60-90780a34ce62" absoluteBounds="2.625, 4, 2, 3.6939111328124996">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_IncomeSessionView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f4a07ec8-c891-4784-8c6d-a5efb1c12c88" absoluteBounds="2.6400000000000006, 4.46, 1.9700000000000002, 3.1339111328125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e0314282-86fb-41bf-8bf8-b39228595cde" absoluteBounds="4.75, 0.5, 2, 4.6554182942708326">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_Income" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d9881ff2-2369-4cb5-9fdd-75d6ba1e0a26" absoluteBounds="4.765, 0.96, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="14e89443-cf81-45d6-8484-d0bd71ed2104" absoluteBounds="11.125, 0.5, 2, 5.6169254557291657">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_POItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2179b9f7-c32f-4a56-a594-19d5d836b04e" absoluteBounds="11.14, 0.96, 1.9700000000000002, 5.0569254557291661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4b99eba4-3d8c-43af-9306-b51b8eb31d77" absoluteBounds="6.875, 0.5, 2, 4.8477197265625">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_Expense" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5c8e59f4-b79e-4be7-a1d4-5aa1aea6dce3" absoluteBounds="6.89, 0.96, 1.9700000000000002, 4.2877197265625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="aa0895b7-1ed3-411f-9802-64e23b67c094" absoluteBounds="6.875, 5.5, 2, 6.1938297526041657">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_ExpenseView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="39acc4ea-8534-45df-9abe-1ec30f52315b" absoluteBounds="6.89, 5.96, 1.9700000000000002, 5.6338297526041661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="128b4cbf-5edb-4023-b232-fcf5cc5259ba" absoluteBounds="4.875, 5.5, 2, 6.3861311848958326">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_IncomeView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="db919520-b1e8-41fd-9db3-5e701dc7b05c" absoluteBounds="4.89, 5.96, 1.9700000000000002, 5.826131184895833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="dada61f8-c652-428e-b719-a10bada19a92" absoluteBounds="13.25, 0.5, 2, 4.6554182942708326">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_SaleReturn" />
+      <nestedChildShapes>
+        <elementListCompartment Id="61147678-0481-4bc4-920a-5d4fed856cf6" absoluteBounds="13.265, 0.96, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8d8f1a13-d2e6-4704-95cf-76180a1328cb" absoluteBounds="15.375, 0.5, 2, 4.4631168619791666">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_SaleReturnItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="319bc5f9-1ac3-4745-b8bb-e97eac429b2c" absoluteBounds="15.39, 0.96, 1.9700000000000002, 3.903116861979167" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5f4f634f-2c30-4cd7-aeb4-5e963502268d" absoluteBounds="17.5, 4.5, 2, 4.6554182942708326">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_CreditReceiveView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="411ddb49-9961-42eb-b83e-e930ae54d3b1" absoluteBounds="17.515, 4.96, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="59ad4586-c219-4bb8-8b2f-6fd566e8d1e8" absoluteBounds="9, 0.5, 2, 7.3476383463541657">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_PO" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fc3c06f3-c475-4ae9-8174-f62c9d5f40af" absoluteBounds="9.015, 0.96, 1.9700000000000002, 6.7876383463541661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0664d947-05b4-4b99-83de-174d37cbdb1c" absoluteBounds="9, 8, 2, 9.6552555338541648">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_POView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2f2e2b53-a761-4956-a043-de429ed24c55" absoluteBounds="9.015, 8.46, 1.9700000000000002, 9.0952555338541661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0a421c4f-ad61-4030-9f47-fe2c831686a0" absoluteBounds="21.75, 0.5, 2, 4.2708154296875">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_Deposit" />
+      <nestedChildShapes>
+        <elementListCompartment Id="74011005-61a1-464b-ad69-bb6df8d2e28a" absoluteBounds="21.765, 0.96, 1.9700000000000002, 3.7108154296875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="16f1302a-e4a6-436b-a329-c9deff227713" absoluteBounds="2.625, 8.25, 2, 4.6554182942708326">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_CreditPaidView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f899827e-0e9b-4d82-942d-3fc25ad1a220" absoluteBounds="2.6400000000000006, 8.71, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e4b6ec8b-89ff-441c-86f9-0ffe546256fe" absoluteBounds="0.5, 13.125, 2, 3.1170068359375">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_CreditPaidItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="109ff550-37fd-4f13-80b9-bd9ed3546a24" absoluteBounds="0.51499999999999968, 13.585, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8fc75f7c-f724-4e07-a416-4cc52a2f99a1" absoluteBounds="3, 13.25, 2, 3.5016097005208326">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_CreditPaidItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="86ff0246-9268-4924-b14a-e0eda3cd248e" absoluteBounds="3.0149999999999997, 13.71, 1.9700000000000002, 2.941609700520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="acf812a0-6a50-4daa-b9d5-9c6f4c2e0091" absoluteBounds="24.125, 0.5, 2, 4.4631168619791666">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_IncomeWeek" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8f68ca74-9015-44fb-943c-063eeb5f1a67" absoluteBounds="24.14, 0.96, 1.9700000000000002, 3.903116861979167" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="55702389-e4c4-4de7-8be4-88182036c3a4" absoluteBounds="24.125, 5.125, 2, 4.8477197265625">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_IncomeWeekView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3f212ee8-911c-4aba-9be0-c4ac1e65e771" absoluteBounds="24.14, 5.585, 1.9700000000000002, 4.2877197265625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c41ee6a6-9b5f-48f5-80e9-12ebf141bb27" absoluteBounds="13.25, 5.25, 2, 5.2323225911458326">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_SaleReturnView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="55ccc52a-18e8-4ece-be8f-bd7949558db3" absoluteBounds="13.265, 5.71, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="455f05e0-0f81-4445-aa9a-b3e61613537e" absoluteBounds="17.5, 0.5, 2, 3.8862125651041666">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_CreditReceive" />
+      <nestedChildShapes>
+        <elementListCompartment Id="59ed0461-9d31-4a5d-8573-a81c95c51926" absoluteBounds="17.515, 0.96, 1.9700000000000002, 3.3262125651041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1b5bf2d2-d9d0-4431-ae5a-c4adde390851" absoluteBounds="0.5, 8.125, 2, 3.8862125651041666">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_CreditPaid" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9fa22b74-941c-44f4-b652-0c0e160cacd0" absoluteBounds="0.51499999999999968, 8.585, 1.9700000000000002, 3.3262125651041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7652f80e-52d3-4800-b9ce-3763f181060a" absoluteBounds="26.75, 0.625, 2, 3.6939111328124996">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_ConsignmentRefund" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b0e22a97-a4b4-428e-88ea-4588b6248c6b" absoluteBounds="26.765, 1.085, 1.9700000000000002, 3.1339111328125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0f91e777-fddc-4947-92ee-d088a5f5153c" absoluteBounds="15.5, 5.375, 2, 6.5784326171875">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_SaleReturnItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9e1e6bb7-71f8-491b-b2e0-eb0b0b2693b3" absoluteBounds="15.515, 5.835, 1.9700000000000002, 6.0184326171875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a746daae-d0ed-4c5e-8a0b-1de5c0682be6" absoluteBounds="26.875, 4.5, 2, 4.4631168619791666">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_ConsignmentRefundView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ba8041c7-480f-4a5f-96dd-3a57f55d2596" absoluteBounds="26.89, 4.96, 1.9700000000000002, 3.903116861979167" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a3f4d121-d8ab-48e7-bd76-f891e9d9e619" absoluteBounds="19.625, 4, 2, 3.8862125651041666">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_CreditReceiveItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="81b8b5b0-0ed8-4f3f-92b0-f4607a2fca4d" absoluteBounds="19.64, 4.4600000000000009, 1.9700000000000002, 3.3262125651041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="577f6c7d-da9d-4fc7-9fc7-44662e957f28" absoluteBounds="19.625, 0.5, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_CreditReceiveItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0828a885-87ab-45ec-9975-022396d88459" absoluteBounds="19.64, 0.96, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2f572784-d22d-46f6-a6db-b1ca262faf09" absoluteBounds="11.25, 6.25, 2, 8.8860498046875">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_POItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="56d29290-9a82-4c94-8c49-ab2e5239da93" absoluteBounds="11.265, 6.71, 1.9700000000000002, 8.3260498046875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f89908c5-76e8-4f59-ac29-7ad4cd71c8de" absoluteBounds="21.75, 5, 2, 5.2323225911458326">
+      <DataClassMoniker Name="/LINQ_FinanceDataContext/Fin_DepositView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d6e4e1d8-23a7-4b93-b3d8-a52c95109132" absoluteBounds="21.765, 5.46, 1.9700000000000002, 4.672322591145833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

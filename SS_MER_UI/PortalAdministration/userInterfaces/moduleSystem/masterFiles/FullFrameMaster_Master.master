@@ -1,0 +1,56 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/PortalAdministration/userInterfaces/moduleSystem/masterFiles/FullFrameMaster.Master" AutoEventWireup="true" CodeBehind="FullFrameMaster_Master.master.cs" Inherits=" SS_MER_UI.PortalAdministration.userInterfaces.moduleSystem.masterFiles.FullFrameMaster_Master" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder_CSS" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_CSS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+
+<asp:Content ID="Content6" ContentPlaceHolderID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder_Header" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Header" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder_Body" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Body" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content4" ContentPlaceHolderID="ContentPlaceHolder_SliderMenu" runat="server">
+
+    <li class="" id="menu_mst">
+        <a href="#">
+            <i class="ion-stats-bars"></i>
+            <span class="menu-title">My Company</span>
+            <i class="arrow"></i>
+        </a>
+        <!--Submenu-->
+        <ul class="collapse" id="menu_mst_group"> 
+             
+              <li id="menu_cmpany"><a href="company"><span data-translate="">Company Info</span></a></li>
+             <li id="menu_checkin"><a href="checkin"><span data-translate="">Daily Check In</span></a></li>
+            
+              <li class="list-divider"></li> 
+             <li id="menu_staff"><a href="staff"><span data-translate="">Our Staff</span></a></li> 
+              <li id="menu_place"><a href="places"><span data-translate="">Our Place</span></a></li>
+              <li id="menu_schedule"><a href="schedule"><span data-translate="">Our Schedule</span></a></li> 
+        </ul>
+
+
+
+    </li>
+
+
+</asp:Content>
+<asp:Content ID="Content5" ContentPlaceHolderID="ContentPlaceHolder_JS" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_JS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+
+
+<asp:Content ID="Content7" ContentPlaceHolderID="cph_slider_general_bar" runat="server">
+   <asp:ContentPlaceHolder ID="cph_slider_general_bar" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+  

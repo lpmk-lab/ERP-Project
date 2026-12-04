@@ -1,0 +1,1 @@
+﻿$.cookie('ProjectName', 'userlogin', { expires: 1, path: '/' });

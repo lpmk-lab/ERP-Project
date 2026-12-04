@@ -1,0 +1,1270 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="..\NPTDC\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\NPTDC\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{0D18F98C-29FA-4D30-8A56-8A37A434E98E}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SS_MER_APP</RootNamespace>
+    <AssemblyName>SS_MER_APP</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress>false</Use64BitIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <WebGreaseLibPath>..\packages\WebGrease.1.5.2\lib</WebGreaseLibPath>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE;DEBUG</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Antlr3.Runtime, Version=3.4.1.9004, Culture=neutral, PublicKeyToken=eb42632606e9261f, processorArchitecture=MSIL">
+      <HintPath>..\packages\Antlr.3.4.1.9004\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="ClaySharp, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>Library\ClaySharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=2.0.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.1016.290\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\library\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="QRCoder, Version=1.4.3.0, Culture=neutral, PublicKeyToken=c4ed5b9ae8358a28, processorArchitecture=MSIL">
+      <HintPath>..\packages\xBei.QRCoder.1.4.3\lib\netstandard2.0\QRCoder.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Device" />
+    <Reference Include="System.Drawing.Common, Version=4.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Drawing.Common.5.0.3\lib\net461\System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.5.0.0\lib\net45\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encoding.CodePages, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encoding.CodePages.5.0.0\lib\net461\System.Text.Encoding.CodePages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.3\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.3.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.2.3\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization, Version=1.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.2.3\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.3\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.3\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.3\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="WebGrease, Version=1.5.2.14234, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\WebGrease.1.5.2\lib\WebGrease.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\bootstrap-theme.css" />
+    <Content Include="Content\bootstrap-theme.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\Site.css" />
+    <Content Include="fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="Global.asax" />
+    <Content Include="Library\ClaySharp.dll" />
+    <Content Include="Modules\EMR\WebServices\WebServiceINV_MRItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Consignment_Refund.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_ControllerEMR_LetterType.asmx" />
+    <Content Include="Modules\EMR\WebServices\Webservice_dataMigration.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRAllergies.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRClinic.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRComplaint.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRDiagnosis.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRDocComment.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMREyeTest.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMREyeTestLeft.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRFamilyHistory.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRInvoice.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Clinic_Item.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Clinic_Service.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_InPatient.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_InPatientItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_InPatientService.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_LuckDraws.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_OT.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_OTItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_OTService.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_ServiceType.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_FinActualIncomeWeek.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_FinSaleReturn.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRInvoiceItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\Webservice_EMRItemBarcode.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRItemPrice.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRItemUOM.asmx" />
+    <Content Include="Modules\EMR\WebServices\Webservice_EMRItemUOMConversion.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRPastMedicalHistory.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRPhysicalExam.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRSocialHistory.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMRVitalSign.asmx" />
+    <Content Include="Modules\EMR\WebServices\Webservice_EMR_CashFlow_DashBoard.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Country.asmx" />
+    <Content Include="Modules\EMR\WebServices\Webservice_EMR_doctorSpeciality.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Generic.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Insurance.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Order.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_PatientDetail.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Patient_ID.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Patient_OtherName.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Payment.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Recommendation.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Speciality.asmx" />
+    <Content Include="Modules\EMR\WebServices\Webservice_EMR_SpecialityGroup.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Station.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_EMR_Visit.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_FinExpense.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_FinExpenseSession.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_FinIncome.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_FinIncomeSession.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_FinSaleReturnItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Fin_CreditPaid.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Fin_CreditPaidItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Fin_CreditReceive.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Fin_CreditReceiveItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Fin_Deposit.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Fin_PO.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Fin_POItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVAdjustment.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVAdjustmentItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVConsignment.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVConsignmentItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVExpireDate.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVLocationMove.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVLocationMoveItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVStockBalance.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVStockException.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVStockExceptionItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVStockIn.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVStockInItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVStockRequestBalance.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVStoreIssue.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVStoreIssueItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVStoreReceipt.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INVStoreReceiptItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INV_MR.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_INV_Notification.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Location_Staff.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_LuckCollect.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_MstAllergyType.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_MstAllergyTypeGroup.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_MstBrand.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_MstCustomer.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_MstDoctor.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_MstExcelImport.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_MstItemGroup.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_MstLocation.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_MstOperator.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_MstStaff.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_MstSupplier.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Mst_Branch.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Mst_CurrencyExchange.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Mst_Item.asmx" />
+    <Content Include="Modules\EMR\WebServices\Webservice_Mst_ServiceType.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Mst_ServiceType_Item.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Mst_Service_Person.asmx" />
+    <Content Include="Modules\EMR\WebServices\Webservice_Mst_StockIn_Supplier.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_OrderItem.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_ProgressNote.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Sale_Report.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_Stock.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_StockRequest.asmx" />
+    <Content Include="Modules\EMR\WebServices\WebService_TONOTest.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_MstBrand.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_MstCar.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_MstCity.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_MstCountry.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_MstCurrency.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_MstCustomer.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_MstItem.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_MstItemGroup.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_MstItemUnit.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_MstStore.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_MstSupplier.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_MstTownship.asmx" />
+    <Content Include="Modules\Master\WebServices\WebService_Stage.asmx" />
+    <Content Include="Modules\Single_Portal\WebServices\WebService_News.asmx" />
+    <Content Include="Modules\Single_Portal\WebServices\WebService_NewsGroup.asmx" />
+    <Content Include="Modules\SYSTEM\LINQS\LINQ_SYSTEM.dbml">
+      <SubType>Designer</SubType>
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>LINQ_SYSTEM.designer.cs</LastGenOutput>
+    </Content>
+    <Content Include="Modules\SYSTEM\WebServices\WebService_ActivityTypes.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_EmailTemplate.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_KnowledgeBase.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_KnowledgeBaseGroup.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_Projects.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_Supports.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_SysCompany.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_SysMenu.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_SysPosition.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_SysProgram.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_SysProgramGroup.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_SysRunningNo.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_SysSetting.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_SysUser.asmx" />
+    <Content Include="Modules\SYSTEM\WebServices\WebService_UserRole.asmx" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="Modules\EMR\LINQs\LINQ_STDOriginal.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>LINQ_STDOriginal.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <None Include="Modules\EMR\LINQs\LINQ_STDOriginal.dbml.layout">
+      <DependentUpon>LINQ_STDOriginal.dbml</DependentUpon>
+    </None>
+    <None Include="Scripts\jquery-1.10.2.intellisense.js" />
+    <Content Include="Scripts\jquery-1.10.2.js" />
+    <Content Include="Scripts\jquery-1.10.2.min.js" />
+    <None Include="Scripts\jquery.validate-vsdoc.js" />
+    <Content Include="Scripts\jquery.validate.js" />
+    <Content Include="Scripts\jquery.validate.min.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.min.js" />
+    <Content Include="Scripts\modernizr-2.6.2.js" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="WebServices\WebService_Attachment.asmx" />
+    <Content Include="WebServices\Webservice_EmailHelper.asmx" />
+    <Content Include="WebServices\WebService_Image.asmx" />
+    <Content Include="WebServices\Webservice_imageController.asmx" />
+    <Content Include="WebServices\WebService_SMS.asmx" />
+    <Content Include="WebServices\WebService_System.asmx" />
+    <Content Include="WebServices\WebService_SystemLog.asmx" />
+    <Content Include="WebServices\WebService_User.asmx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Commons\HardCode\HCMst.cs" />
+    <Compile Include="Commons\Method\StaffBranchRelationship\StaffBranchRelationship.cs" />
+    <Compile Include="Controllers\Controller_Attachment.cs" />
+    <Compile Include="Controllers\Controller_Image.cs" />
+    <Compile Include="Controllers\Controller_SMSGateway.cs" />
+    <Compile Include="Controllers\model.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\EMR\Controllers\ControllerLuckCollect.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_dataMigration.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_Clinic_Item.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_EyeTest.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_EyeTestLeft.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_Inpatient.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_InpatientItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_InpatientService.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_OT.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_OTItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_OTService.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_LuckDraw.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_ServiceType.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_TONOTest.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_FinActualIncomeWeek.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Fin_Consignment_Refund.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Fin_CreditPaid.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Fin_CreditPaidItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Fin_CreditReceive.cs" />
+    <Compile Include="Modules\EMR\Controllers\ContController_EMR_Patient_ID.cs" />
+    <Compile Include="Modules\EMR\Controllers\ControllerEMR_LetterType .cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRInsurance.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRInvoice.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRInvoiceItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRItemPrice.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRPastMedicalHistory.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRAllergie.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRComplaint.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRDiagnosis.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRDocComment.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRFamilyHistory.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRItemBarcode.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRItemUOM.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRItemUOMConversion.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRPatientDetail.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRPhysicalExam.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRProgressNote.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRSocialHistory.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRVisit.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMRVitalSign.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_CashFlow_DashBoard.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_Clinic.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_Clinic_Service.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_doctorSpeciality.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_Generic.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_Order.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_Patient_OtherName.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_Payment.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_Recommendation.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_Speciality.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_SpecialityGroup.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR_Station.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_EMR__Country.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_FinExpense.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_FinExpenseSession.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_FinIncome.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_FinIncomeSession.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_FinSaleReturn .cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Fin_CreditReceiveItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Fin_Deposit.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Fin_PO.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Fin_POItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVAdjustment.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVAdjustmentItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVConsignment.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVConsignmentItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVExpireDate.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVLocationMove.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVLocationMoveItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVStockBalance.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVStockException.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVStockExceptionItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVStockIn.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVStockInItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVStockRequestBalance.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVStoreIssue.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVStoreIssueItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_FinSaleReturnItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVStoreReceipt.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INVStoreReceiptItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INV_MR.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INV_MRItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_INV_Notification.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Location_Staff.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_MstAllergyType.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_MstAllergyTypeGroup.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_MstBrand.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_MstCustomer.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_MstDoctor.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_MstItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_MstItemGroup.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_MstLocation.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_MstOperator.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_MstStaff.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_MstSupplier.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Mst_Branch.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Mst_CurrencyExchange.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Mst_ServiceType.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Mst_ServiceType_Item.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Mst_ServiceType_Person.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Mst_StockIn_Supplier.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_OrderItem.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Sale_Report.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_Stock.cs" />
+    <Compile Include="Modules\EMR\Controllers\Controller_StockRequest.cs" />
+    <Compile Include="Modules\EMR\LINQs\LINQ_Billing.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LINQ_Billing.dbml</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="Modules\EMR\LINQs\LINQ_EMR.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LINQ_EMR.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\EMR\LINQs\LINQ_Finance.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LINQ_Finance.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\EMR\LINQs\LINQ_INV.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LINQ_INV.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\EMR\LINQs\LINQ_Master.cs">
+      <DependentUpon>LINQ_Master.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\EMR\LINQs\LINQ_Master.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LINQ_Master.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\EMR\LINQs\LINQ_STDOriginal.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LINQ_STDOriginal.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebServiceINV_MRItem.asmx.cs">
+      <DependentUpon>WebServiceINV_MRItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Consignment_Refund.asmx.cs">
+      <DependentUpon>WebService_Consignment_Refund.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_ControllerEMR_LetterType.asmx.cs">
+      <DependentUpon>WebService_ControllerEMR_LetterType.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\Webservice_dataMigration.asmx.cs">
+      <DependentUpon>Webservice_dataMigration.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRAllergies.asmx.cs">
+      <DependentUpon>WebService_EMRAllergies.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRClinic.asmx.cs">
+      <DependentUpon>WebService_EMRClinic.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRComplaint.asmx.cs">
+      <DependentUpon>WebService_EMRComplaint.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRDiagnosis.asmx.cs">
+      <DependentUpon>WebService_EMRDiagnosis.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRDocComment.asmx.cs">
+      <DependentUpon>WebService_EMRDocComment.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMREyeTest.asmx.cs">
+      <DependentUpon>WebService_EMREyeTest.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMREyeTestLeft.asmx.cs">
+      <DependentUpon>WebService_EMREyeTestLeft.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRFamilyHistory.asmx.cs">
+      <DependentUpon>WebService_EMRFamilyHistory.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRInvoice.asmx.cs">
+      <DependentUpon>WebService_EMRInvoice.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Clinic_Item.asmx.cs">
+      <DependentUpon>WebService_EMR_Clinic_Item.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Clinic_Service.asmx.cs">
+      <DependentUpon>WebService_EMR_Clinic_Service.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_InPatient.asmx.cs">
+      <DependentUpon>WebService_EMR_InPatient.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_InPatientItem.asmx.cs">
+      <DependentUpon>WebService_EMR_InPatientItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_InPatientService.asmx.cs">
+      <DependentUpon>WebService_EMR_InPatientService.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_LuckDraws.asmx.cs">
+      <DependentUpon>WebService_EMR_LuckDraws.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_OT.asmx.cs">
+      <DependentUpon>WebService_EMR_OT.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_OTItem.asmx.cs">
+      <DependentUpon>WebService_EMR_OTItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_OTService.asmx.cs">
+      <DependentUpon>WebService_EMR_OTService.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_ServiceType.asmx.cs">
+      <DependentUpon>WebService_EMR_ServiceType.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_FinActualIncomeWeek.asmx.cs">
+      <DependentUpon>WebService_FinActualIncomeWeek.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_FinSaleReturn.asmx.cs">
+      <DependentUpon>WebService_FinSaleReturn.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRInvoiceItem.asmx.cs">
+      <DependentUpon>WebService_EMRInvoiceItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\Webservice_EMRItemBarcode.asmx.cs">
+      <DependentUpon>Webservice_EMRItemBarcode.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRItemPrice.asmx.cs">
+      <DependentUpon>WebService_EMRItemPrice.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRItemUOM.asmx.cs">
+      <DependentUpon>WebService_EMRItemUOM.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\Webservice_EMRItemUOMConversion.asmx.cs">
+      <DependentUpon>Webservice_EMRItemUOMConversion.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRPastMedicalHistory.asmx.cs">
+      <DependentUpon>WebService_EMRPastMedicalHistory.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRPhysicalExam.asmx.cs">
+      <DependentUpon>WebService_EMRPhysicalExam.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRSocialHistory.asmx.cs">
+      <DependentUpon>WebService_EMRSocialHistory.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMRVitalSign.asmx.cs">
+      <DependentUpon>WebService_EMRVitalSign.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\Webservice_EMR_CashFlow_DashBoard.asmx.cs">
+      <DependentUpon>Webservice_EMR_CashFlow_DashBoard.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Country.asmx.cs">
+      <DependentUpon>WebService_EMR_Country.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\Webservice_EMR_doctorSpeciality.asmx.cs">
+      <DependentUpon>Webservice_EMR_doctorSpeciality.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Generic.asmx.cs">
+      <DependentUpon>WebService_EMR_Generic.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Insurance.asmx.cs">
+      <DependentUpon>WebService_EMR_Insurance.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Order.asmx.cs">
+      <DependentUpon>WebService_EMR_Order.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_PatientDetail.asmx.cs">
+      <DependentUpon>WebService_EMR_PatientDetail.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Patient_ID.asmx.cs">
+      <DependentUpon>WebService_EMR_Patient_ID.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Patient_OtherName.asmx.cs">
+      <DependentUpon>WebService_EMR_Patient_OtherName.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Payment.asmx.cs">
+      <DependentUpon>WebService_EMR_Payment.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Recommendation.asmx.cs">
+      <DependentUpon>WebService_EMR_Recommendation.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Speciality.asmx.cs">
+      <DependentUpon>WebService_EMR_Speciality.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\Webservice_EMR_SpecialityGroup.asmx.cs">
+      <DependentUpon>Webservice_EMR_SpecialityGroup.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Station.asmx.cs">
+      <DependentUpon>WebService_EMR_Station.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_EMR_Visit.asmx.cs">
+      <DependentUpon>WebService_EMR_Visit.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_FinExpense.asmx.cs">
+      <DependentUpon>WebService_FinExpense.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_FinExpenseSession.asmx.cs">
+      <DependentUpon>WebService_FinExpenseSession.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_FinIncome.asmx.cs">
+      <DependentUpon>WebService_FinIncome.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_FinIncomeSession.asmx.cs">
+      <DependentUpon>WebService_FinIncomeSession.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_FinSaleReturnItem.asmx.cs">
+      <DependentUpon>WebService_FinSaleReturnItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Fin_CreditPaid.asmx.cs">
+      <DependentUpon>WebService_Fin_CreditPaid.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Fin_CreditPaidItem.asmx.cs">
+      <DependentUpon>WebService_Fin_CreditPaidItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Fin_CreditReceive.asmx.cs">
+      <DependentUpon>WebService_Fin_CreditReceive.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Fin_CreditReceiveItem.asmx.cs">
+      <DependentUpon>WebService_Fin_CreditReceiveItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Fin_Deposit.asmx.cs">
+      <DependentUpon>WebService_Fin_Deposit.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Fin_PO.asmx.cs">
+      <DependentUpon>WebService_Fin_PO.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Fin_POItem.asmx.cs">
+      <DependentUpon>WebService_Fin_POItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVAdjustment.asmx.cs">
+      <DependentUpon>WebService_INVAdjustment.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVAdjustmentItem.asmx.cs">
+      <DependentUpon>WebService_INVAdjustmentItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVConsignment.asmx.cs">
+      <DependentUpon>WebService_INVConsignment.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVConsignmentItem.asmx.cs">
+      <DependentUpon>WebService_INVConsignmentItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVExpireDate.asmx.cs">
+      <DependentUpon>WebService_INVExpireDate.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVLocationMove.asmx.cs">
+      <DependentUpon>WebService_INVLocationMove.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVLocationMoveItem.asmx.cs">
+      <DependentUpon>WebService_INVLocationMoveItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVStockBalance.asmx.cs">
+      <DependentUpon>WebService_INVStockBalance.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVStockException.asmx.cs">
+      <DependentUpon>WebService_INVStockException.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVStockExceptionItem.asmx.cs">
+      <DependentUpon>WebService_INVStockExceptionItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVStockIn.asmx.cs">
+      <DependentUpon>WebService_INVStockIn.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVStockInItem.asmx.cs">
+      <DependentUpon>WebService_INVStockInItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVStockRequestBalance.asmx.cs">
+      <DependentUpon>WebService_INVStockRequestBalance.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVStoreIssue.asmx.cs">
+      <DependentUpon>WebService_INVStoreIssue.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVStoreIssueItem.asmx.cs">
+      <DependentUpon>WebService_INVStoreIssueItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVStoreReceipt.asmx.cs">
+      <DependentUpon>WebService_INVStoreReceipt.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INVStoreReceiptItem.asmx.cs">
+      <DependentUpon>WebService_INVStoreReceiptItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INV_MR.asmx.cs">
+      <DependentUpon>WebService_INV_MR.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_INV_Notification.asmx.cs">
+      <DependentUpon>WebService_INV_Notification.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Location_Staff.asmx.cs">
+      <DependentUpon>WebService_Location_Staff.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_LuckCollect.asmx.cs">
+      <DependentUpon>WebService_LuckCollect.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_MstAllergyType.asmx.cs">
+      <DependentUpon>WebService_MstAllergyType.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_MstAllergyTypeGroup.asmx.cs">
+      <DependentUpon>WebService_MstAllergyTypeGroup.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_MstBrand.asmx.cs">
+      <DependentUpon>WebService_MstBrand.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_MstCustomer.asmx.cs">
+      <DependentUpon>WebService_MstCustomer.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_MstDoctor.asmx.cs">
+      <DependentUpon>WebService_MstDoctor.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_MstExcelImport.asmx.cs">
+      <DependentUpon>WebService_MstExcelImport.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_MstItemGroup.asmx.cs">
+      <DependentUpon>WebService_MstItemGroup.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_MstLocation.asmx.cs">
+      <DependentUpon>WebService_MstLocation.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_MstOperator.asmx.cs">
+      <DependentUpon>WebService_MstOperator.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_MstStaff.asmx.cs">
+      <DependentUpon>WebService_MstStaff.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_MstSupplier.asmx.cs">
+      <DependentUpon>WebService_MstSupplier.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Mst_Branch.asmx.cs">
+      <DependentUpon>WebService_Mst_Branch.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Mst_CurrencyExchange.asmx.cs">
+      <DependentUpon>WebService_Mst_CurrencyExchange.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Mst_Item.asmx.cs">
+      <DependentUpon>WebService_Mst_Item.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\Webservice_Mst_ServiceType.asmx.cs">
+      <DependentUpon>Webservice_Mst_ServiceType.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Mst_ServiceType_Item.asmx.cs">
+      <DependentUpon>WebService_Mst_ServiceType_Item.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Mst_Service_Person.asmx.cs">
+      <DependentUpon>WebService_Mst_Service_Person.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\Webservice_Mst_StockIn_Supplier.asmx.cs">
+      <DependentUpon>Webservice_Mst_StockIn_Supplier.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_OrderItem.asmx.cs">
+      <DependentUpon>WebService_OrderItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_ProgressNote.asmx.cs">
+      <DependentUpon>WebService_ProgressNote.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Sale_Report.asmx.cs">
+      <DependentUpon>WebService_Sale_Report.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_Stock.asmx.cs">
+      <DependentUpon>WebService_Stock.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_StockRequest.asmx.cs">
+      <DependentUpon>WebService_StockRequest.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\EMR\WebServices\WebService_TONOTest.asmx.cs">
+      <DependentUpon>WebService_TONOTest.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\Controllers\Controller_MstBrand.cs" />
+    <Compile Include="Modules\Master\Controllers\Controller_MstItemUnit.cs" />
+    <Compile Include="Modules\Master\Controllers\Controller_MstTownship.cs" />
+    <Compile Include="Modules\Master\Controllers\Controller_MstSupplier.cs" />
+    <Compile Include="Modules\Master\Controllers\Controller_MstStore.cs" />
+    <Compile Include="Modules\Master\Controllers\Controller_MstItemGroup.cs" />
+    <Compile Include="Modules\Master\Controllers\Controller_MstItem.cs" />
+    <Compile Include="Modules\Master\Controllers\Controller_MstCustomer.cs" />
+    <Compile Include="Modules\Master\Controllers\Controller_MstCurrency.cs" />
+    <Compile Include="Modules\Master\Controllers\Controller_MstCountry.cs" />
+    <Compile Include="Modules\Master\Controllers\Controller_MstCity.cs" />
+    <Compile Include="Modules\Master\Controllers\Controller_MstCar.cs" />
+    <Compile Include="Modules\Master\Controllers\Controller_Stage.cs" />
+    <Compile Include="Modules\Master\LINQS\LINQ_Master.cs">
+      <DependentUpon>LINQ_Master.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\Master\LINQS\LINQ_Master.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LINQ_Master.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_MstBrand.asmx.cs">
+      <DependentUpon>WebService_MstBrand.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_MstCar.asmx.cs">
+      <DependentUpon>WebService_MstCar.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_MstCity.asmx.cs">
+      <DependentUpon>WebService_MstCity.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_MstCountry.asmx.cs">
+      <DependentUpon>WebService_MstCountry.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_MstCurrency.asmx.cs">
+      <DependentUpon>WebService_MstCurrency.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_MstCustomer.asmx.cs">
+      <DependentUpon>WebService_MstCustomer.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_MstItem.asmx.cs">
+      <DependentUpon>WebService_MstItem.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_MstItemGroup.asmx.cs">
+      <DependentUpon>WebService_MstItemGroup.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_MstItemUnit.asmx.cs">
+      <DependentUpon>WebService_MstItemUnit.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_MstStore.asmx.cs">
+      <DependentUpon>WebService_MstStore.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_MstSupplier.asmx.cs">
+      <DependentUpon>WebService_MstSupplier.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_MstTownship.asmx.cs">
+      <DependentUpon>WebService_MstTownship.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Master\WebServices\WebService_Stage.asmx.cs">
+      <DependentUpon>WebService_Stage.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Single_Portal\Controllers\Controller_News.cs" />
+    <Compile Include="Modules\Single_Portal\Controllers\Controller_NewsGroup.cs" />
+    <Compile Include="Modules\Single_Portal\LINQs\LINQ_Portal.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LINQ_Portal.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\Single_Portal\WebServices\WebService_News.asmx.cs">
+      <DependentUpon>WebService_News.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\Single_Portal\WebServices\WebService_NewsGroup.asmx.cs">
+      <DependentUpon>WebService_NewsGroup.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_SysMenu.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_SysPosition.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_UserRole.cs" />
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_SysMenu.asmx.cs">
+      <DependentUpon>WebService_SysMenu.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_SysPosition.asmx.cs">
+      <DependentUpon>WebService_SysPosition.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_UserRole.asmx.cs">
+      <DependentUpon>WebService_UserRole.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controllers\Controller_Common.cs" />
+    <Compile Include="Controllers\Controller_EmailHelper.cs" />
+    <Compile Include="Controllers\Controller_FileUpload.cs" />
+    <Compile Include="Controllers\Controller_MyanmarNumbering.cs" />
+    <Compile Include="Controllers\Controller_RunningNo.cs" />
+    <Compile Include="Controllers\Controller_Stock_Transaction.cs" />
+    <Compile Include="Controllers\Controller_SystematicMMFont.cs" />
+    <Compile Include="Controllers\Controller_SystemLog.cs" />
+    <Compile Include="Controllers\Controller_SystemUser.cs" />
+    <Compile Include="Controllers\Controller_TextEncryption.cs" />
+    <Compile Include="Controllers\Controller_User.cs" />
+    <Compile Include="Controllers\Controller_User_Access.cs" />
+    <Compile Include="Controllers\dynamaic.cs" />
+    <Compile Include="Controllers\LINQ_FINDataContext.cs" />
+    <Compile Include="LINQs\LINQ_System.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LINQ_System.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_ActivityTypes.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_EmailTemplate.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_KnowledgeBase.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_KnowledgeBaseGroup.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_Projects.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_RunningNo.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_Supports.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_SysCompany.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_SysProgram.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_SysProgramGroup.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_SysSetting.cs" />
+    <Compile Include="Modules\SYSTEM\Controllers\Controller_SysUser.cs" />
+    <Compile Include="Modules\SYSTEM\LINQS\LINQ_SYSTEM.designer.cs">
+      <DependentUpon>LINQ_SYSTEM.dbml</DependentUpon>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_ActivityTypes.asmx.cs">
+      <DependentUpon>WebService_ActivityTypes.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_EmailTemplate.asmx.cs">
+      <DependentUpon>WebService_EmailTemplate.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_KnowledgeBase.asmx.cs">
+      <DependentUpon>WebService_KnowledgeBase.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_KnowledgeBaseGroup.asmx.cs">
+      <DependentUpon>WebService_KnowledgeBaseGroup.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_Projects.asmx.cs">
+      <DependentUpon>WebService_Projects.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_Supports.asmx.cs">
+      <DependentUpon>WebService_Supports.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_SysCompany.asmx.cs">
+      <DependentUpon>WebService_SysCompany.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_SysProgram.asmx.cs">
+      <DependentUpon>WebService_SysProgram.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_SysProgramGroup.asmx.cs">
+      <DependentUpon>WebService_SysProgramGroup.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_SysRunningNo.asmx.cs">
+      <DependentUpon>WebService_SysRunningNo.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_SysSetting.asmx.cs">
+      <DependentUpon>WebService_SysSetting.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\SYSTEM\WebServices\WebService_SysUser.asmx.cs">
+      <DependentUpon>WebService_SysUser.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="WebServices\WebService_Attachment.asmx.cs">
+      <DependentUpon>WebService_Attachment.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WebServices\Webservice_EmailHelper.asmx.cs">
+      <DependentUpon>Webservice_EmailHelper.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WebServices\WebService_Image.asmx.cs">
+      <DependentUpon>WebService_Image.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WebServices\Webservice_imageController.asmx.cs">
+      <DependentUpon>Webservice_imageController.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WebServices\WebService_SMS.asmx.cs">
+      <DependentUpon>WebService_SMS.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WebServices\WebService_System.asmx.cs">
+      <DependentUpon>WebService_System.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WebServices\WebService_SystemLog.asmx.cs">
+      <DependentUpon>WebService_SystemLog.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WebServices\WebService_User.asmx.cs">
+      <DependentUpon>WebService_User.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="LINQs\LINQ_System.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>LINQ_System.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="fonts\glyphicons-halflings-regular.eot" />
+    <None Include="LINQs\LINQ_System.dbml.layout">
+      <DependentUpon>LINQ_System.dbml</DependentUpon>
+    </None>
+    <Content Include="Modules\Master\LINQS\LINQ_Master.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>LINQ_Master.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Modules\EMR\LINQs\LINQ_Master.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>LINQ_Master.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Modules\EMR\LINQs\LINQ_EMR.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>LINQ_EMR.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Modules\EMR\LINQs\LINQ_Finance.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>LINQ_Finance.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Modules\EMR\LINQs\LINQ_INV.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>LINQ_INV.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Modules\EMR\LINQs\LINQ_Billing.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>LINQ_Billing.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Modules\EMR\LINQs\LINQ_Billing.dbml.layout">
+      <DependentUpon>LINQ_Billing.dbml</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Modules\EMR\LINQs\LINQ_INV.dbml.layout">
+      <DependentUpon>LINQ_INV.dbml</DependentUpon>
+    </None>
+    <None Include="Modules\Master\LINQS\LINQ_Master.dbml.layout">
+      <DependentUpon>LINQ_Master.dbml</DependentUpon>
+    </None>
+    <Content Include="Modules\Single_Portal\LINQs\LINQ_Portal.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>LINQ_Portal.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <None Include="Modules\Single_Portal\LINQs\LINQ_Portal.dbml.layout">
+      <DependentUpon>LINQ_Portal.dbml</DependentUpon>
+    </None>
+    <None Include="Modules\SYSTEM\LINQS\LINQ_SYSTEM.dbml.layout">
+      <DependentUpon>LINQ_SYSTEM.dbml</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\PublishProfiles\FolderProfile.pubxml" />
+    <Content Include="Views\Shared\Error.cshtml" />
+    <Content Include="Views\_ViewStart.cshtml" />
+    <Content Include="Views\Shared\_Layout.cshtml" />
+    <Content Include="Views\web.config" />
+    <Content Include="Scripts\jquery-1.10.2.min.map" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Models\" />
+    <Folder Include="Modules\EMR\img\" />
+    <Folder Include="Newtonsoft\" />
+    <Folder Include="Views\Controller_FinSaleReturn\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Modules\EMR\LINQs\LINQ_Master.dbml.layout">
+      <DependentUpon>LINQ_Master.dbml</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Modules\EMR\LINQs\LINQ_EMR.dbml.layout">
+      <DependentUpon>LINQ_EMR.dbml</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Modules\EMR\LINQs\LINQ_Finance.dbml.layout">
+      <DependentUpon>LINQ_Finance.dbml</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>2227</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:4000/</IISUrl>
+          <OverrideIISAppRootUrl>True</OverrideIISAppRootUrl>
+          <IISAppRootUrl>http://localhost:4000/</IISAppRootUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <Target Name="CopyRoslynFiles" AfterTargets="AfterBuild" Condition="!$(Disable_CopyWebApplication) And '$(OutDir)' != '$(OutputPath)'">
+    <ItemGroup>
+      <RoslynFiles Include="$(CscToolPath)\*" />
+    </ItemGroup>
+    <MakeDir Directories="$(WebProjectOutputDir)\bin\roslyn" />
+    <Copy SourceFiles="@(RoslynFiles)" DestinationFolder="$(WebProjectOutputDir)\bin\roslyn" SkipUnchangedFiles="true" Retries="$(CopyRetryCount)" RetryDelayMilliseconds="$(CopyRetryDelayMilliseconds)" />
+  </Target>
+</Project>

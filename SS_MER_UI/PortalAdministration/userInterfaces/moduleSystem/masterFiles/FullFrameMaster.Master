@@ -1,0 +1,869 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="FullFrameMaster.master.cs" Inherits=" SS_MER_UI.PortalAdministration.userInterfaces.moduleSystem.masterFiles.FullFrameMaster" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Wellak" />
+    <title style="color: red;">Mini ERP</title>
+    <link rel="shortcut icon" type="text/x-html-insertion" href='<%=ResolveUrl("../../../img/profile-photos/Logo.jpg") %>' />
+
+    <link href='<%= ResolveUrl("../../../css/bootstrap.min.css")%>' rel="stylesheet">
+    <link href='<%= ResolveUrl("../../../css/font-awesome.min.css")%>' rel="stylesheet">
+    <link href='<%= ResolveUrl("../../../css/nifty.min.css")%>' rel="stylesheet">
+    <link href='<%= ResolveUrl("../../../css/demo/nifty-demo-icons.min.css")%>' rel="stylesheet">
+    <link href='<%= ResolveUrl("../../../plugins/toastr/toastr.min.css")%>' rel="stylesheet" />
+    <link href='<%= ResolveUrl("../../../plugins/pace/pace.min.css")%>' rel="stylesheet">
+    <script src='<%= ResolveUrl("../../../plugins/pace/pace.min.js")%>'></script>
+        <link href='<%= ResolveUrl("../../../plugins/switchery/switchery.min.css")%>' rel="stylesheet">
+    <link href='<%= ResolveUrl("../../../plugins/datatables/extensions/Responsive/css/responsive.dataTables.min.css")%>' rel="stylesheet">
+    <link href='<%= ResolveUrl("common.css")%>' rel="stylesheet">
+    <link href='<%= ResolveUrl("../../../css/demo/nifty-demo.min.css")%>' rel="stylesheet">
+    <link href='<%= ResolveUrl("../../../plugins/ionicons/css/ionicons.min.css")%>' rel="stylesheet">
+
+    <link href='<%= ResolveUrl("../../../plugins/themify-icons/themify-icons.min.css")%>' rel="stylesheet" />
+
+    <link href='<%= ResolveUrl("../../../plugins/jquery-loading/jquery.loading.min.css")%>' rel="stylesheet" />
+    <script src='<%= ResolveUrl("../../../js/jquery.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../plugins/bootbox/bootbox.js")%>'></script>
+     <%--<script src='<%= ResolveUrl("../../../plugins/iconify/code_iconify_design.js")%>'></script>--%>
+
+    <style>
+        svg.iconify.ironico {
+            color: #1976d2;
+        }
+        .dx-toolbar-button:nth-of-type(1) span {  
+    color: red;  
+ 
+}  
+
+.dx-toolbar-button:nth-of-type(2) span {  
+    color: green;  
+}     .dx-overlay-wrapper {
+            z-index: 17000 !important;
+        }
+        body, #content-container {
+            color: #090a0a;
+        }
+
+        .brand-title {
+            line-height: 20px;
+        }
+
+        span.brand-text {
+            color: #337ab7;
+            font-family:'Pyidaungsu' !important;
+            font-weight:unset;
+        }
+        .navbar-content {
+    background-color: #d9d9d9;
+}
+        .navbar-brand {
+            padding: 3px;
+        }
+
+        .dx-datagrid .dx-link {
+          color: #0b0b0b !important;
+        }
+        /* ===== BASE ===== */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+body {
+  background: #f5f7fa !important;
+  font-family: 'Roboto', sans-serif;
+  color: #333;
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* ===== NAVBAR ===== */
+#navbar {
+  background: #ffffff !important;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+}
+#navbar .navbar-brand {
+  color: #1f2937 !important;
+  font-weight: 700;
+  font-size: 18px;
+}
+#navbar .nav > li > a {
+  color: #4b5563 !important;
+  font-weight: 500;
+  padding: 12px 16px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+#navbar .nav > li > a:hover {
+  background: #f3f4f6;
+  color: #111827 !important;
+}
+
+/* ===== SIDEBAR ===== */
+#mainnav-container {
+  background: #ffffff !important;
+  border-right: 1px solid #e5e7eb;
+  box-shadow: 2px 0 6px rgba(0,0,0,0.05);
+}
+#mainnav-menu > li > a {
+  color: #374151;
+  font-weight: 500;
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin: 2px 8px;
+  transition: all 0.2s;
+}
+#mainnav-menu > li > a:hover {
+  background: #e5f1ff;
+  color: #1d4ed8;
+}
+#mainnav-menu .list-header {
+  font-size: 12px;
+  color: #9ca3af;
+  text-transform: uppercase;
+  margin: 16px 10px 8px;
+  font-weight: 600;
+}
+
+/* ===== PANELS ===== */
+.panel {
+  background: #ffffff !important;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  margin: 20px 0;
+}
+.panel-heading {
+  background: #ffffff !important;
+  border-bottom: 1px solid #e5e7eb;
+  font-weight: 600;
+  font-size: 15px;
+  color: #1f2937;
+  padding: 12px 16px;
+}
+
+/* ===== FOOTER ===== */
+#footer {
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  color: #6b7280;
+  font-size: 13px;
+  padding: 12px;
+  margin-top: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* ===== BUTTONS (Material Flat) ===== */
+.btn {
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 500;
+  border: none;
+  transition: all 0.2s ease;
+}
+.btn-primary {
+  background: #2563eb;
+  color: #fff;
+  box-shadow: 0 2px 4px rgba(37, 99, 235, 0.25);
+}
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+.btn-dark {
+  background: #374151;
+  color: #fff;
+}
+.btn-dark:hover {
+  background: #111827;
+}
+
+/* ===== DATAGRID ===== */
+.dx-datagrid {
+  background: #ffffff !important;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+.dx-datagrid-headers .dx-row {
+  background: #f9fafb !important;
+  color: #111827;
+  font-weight: 600;
+  font-size: 13px;
+}.navbar-content
+.dx-datagrid-rowsview .dx-row {
+  transition: background 0.2s;
+}
+.dx-datagrid-rowsview .dx-row:hover {
+  background: #f3f4f6 !important;
+}
+/* ===== SIDEBAR (Material-like Flat) ===== */
+#aside-container {
+    background: #ffffff;
+    border-right: 1px solid #e5e7eb;
+    width: 260px;
+    box-shadow: 2px 0 6px rgba(0,0,0,0.05);
+    font-family: 'Roboto', sans-serif;
+}
+
+#aside .nav-tabs {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #e5e7eb;
+    margin: 0;
+}
+
+#aside .nav-tabs li {
+    flex: 1;
+    text-align: center;
+}
+
+#aside .nav-tabs li a {
+    display: block;
+    padding: 12px 0;
+    font-weight: 500;
+    color: #374151;
+    text-transform: uppercase;
+    font-size: 12px;
+    transition: all 0.2s;
+    border-bottom: 2px solid transparent;
+}
+
+#aside .nav-tabs li.active a,
+#aside .nav-tabs li a:hover {
+    color: #2563eb;
+    border-bottom: 2px solid #2563eb;
+}
+
+/* ===== TAB CONTENT ===== */
+#aside .tab-content {
+    padding: 15px;
+    font-size: 13px;
+    color: #4b5563;
+}
+
+#aside .tab-content p {
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+#aside .list-group {
+    background: #f9fafb;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+#aside .list-group a {
+    display: flex;
+    align-items: center;
+    padding: 10px 12px;
+    border-radius: 6px;
+    color: #374151;
+    text-decoration: none;
+    font-weight: 500;
+    margin-bottom: 4px;
+    transition: all 0.2s;
+}
+
+#aside .list-group a:hover {
+    background: #e5f1ff;
+    color: #1d4ed8;
+}
+
+#aside hr {
+    border-color: #e5e7eb;
+    margin: 12px 0;
+}
+
+#aside small em {
+    font-style: normal;
+    color: #6b7280;
+    display: block;
+    margin-bottom: 4px;
+}
+/* Save button (was btn-success) */
+.btn-success {
+    background-color: #10b981 !important; /* green */
+    color: white !important;
+    border: none !important;
+    border-radius: 6px !important;
+    padding: 10px 18px !important;
+    font-weight: 500 !important;
+    font-family: 'Roboto', sans-serif !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+    transition: 0.3s !important;
+}
+.btn-success:hover {
+    background-color: #059669 !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15) !important;
+}
+
+/* Print Voucher button (was btn-primary) */
+.btn-primary {
+    background-color: #3b82f6 !important; /* blue */
+    color: white !important;
+    border: none !important;
+    border-radius: 6px !important;
+    padding: 10px 18px !important;
+    font-weight: 500 !important;
+    font-family: 'Roboto', sans-serif !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+    transition: 0.3s !important;
+}
+.btn-primary:hover {
+    background-color: #2563eb !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15) !important;
+}
+
+/* New button (was btn-dark) */
+.btn-dark {
+    background-color: #6366f1 !important; /* indigo */
+    color: white !important;
+    border: none !important;
+    border-radius: 6px !important;
+    padding: 10px 18px !important;
+    font-weight: 500 !important;
+    font-family: 'Roboto', sans-serif !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+    transition: 0.3s !important;
+}
+.btn-dark:hover {
+    background-color: #4f46e5 !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15) !important;
+}
+.menu-notification {
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 2px 6px;
+  margin-left: 6px;
+  position: relative;
+  top: -8px;
+  right: 0;
+  display: inline-block;
+  min-width: 18px;
+  text-align: center;
+}
+
+    </style>
+
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_CSS" runat="server">
+    </asp:ContentPlaceHolder>
+    <script type="text/javascript">        
+</script>
+</head>
+
+<!--TIPS-->
+<!--You may remove all ID or Class names which contain "demo-", they are only used for demonstration. -->
+<body <%--onunload="bodyUnload();" --%> onclick="clicked=true;">
+    <form runat="server">
+        <div id="container">
+            <%--Collapse -> mainnav-sm Expanded -> mainnav-lg--%>
+
+            <!--NAVBAR-->
+            <!--===================================================-->
+            <header id="navbar" class="no-print">
+
+                <div id="navbar-container" class="boxed navbar-fixed-top">
+
+                    <!--Brand logo & name-->
+                    <!--================================-->
+
+                    <div class="navbar-header">
+                        <a href="#" class="navbar-brand" style="background-color: #fff;">
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder_headLogo" runat="server">
+                                
+                        <%--        <img src="/PortalAdministration/img/platform/mini_erp_small.png" alt="..." loading="lazy" style="height: 42px; margin-top: 9px; margin-left: 0px;" class="brand-icon img-responsive">--%>
+                                <div class="brand-title">
+                                 <img src='<%= ResolveUrl("../../../img/profile-photos/Logo.jpg")%>' alt="..." loading="lazy" style="height: 62px; margin-top: 9px; margin-left: 0px;" class="brand-icon img-responsive">
+                                </div>
+                            </asp:ContentPlaceHolder>
+                        </a>
+                    </div>
+                    <!--================================-->
+                    <!--End brand logo & name-->
+
+
+                    <!--Navbar Dropdown-->
+                    <!--================================-->
+                    <div class="navbar-content no-print">
+                        <ul class="nav navbar-top-links">
+
+                            <!--Navigation toogle button-->
+                            <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+                            <li class="tgl-menu-btn">
+                                <a class="mainnav-toggle" href="#">
+                                    <i class="demo-pli-list-view"></i>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="platform" class="dropdown-toggle">
+                                    <i class="demo-pli-home"></i>
+
+                                </a>
+                            </li>
+
+
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder_top_menu" runat="server">
+                            </asp:ContentPlaceHolder>
+
+
+
+
+                        </ul>
+
+                        <ul class="nav navbar-top-links hidden-xs">
+                            <li style="margin-top: 15px;">
+                                <asp:ContentPlaceHolder ID="ContentPlaceHolder_TopLeftMenu" runat="server">
+                                </asp:ContentPlaceHolder>
+                            </li>
+
+
+                            <li id="menu_setting">
+                                <a href="#" class="aside-toggle">
+                                    <i class="demo-pli-dot-vertical"></i>
+                                </a>
+                            </li>
+                            <li style="display: none;">
+                                <div class="custom-search-form">
+                                    <label class="btn btn-trans" for="search-input" data-toggle="collapse" data-target="#nav-searchbox">
+                                        <i class="demo-pli-magnifi-glass"></i>
+                                    </label>
+                                    <form>
+                                        <div class="search-container collapse" id="nav-searchbox">
+                                        </div>
+                                    </form>
+                                </div>
+                            </li>
+                        </ul>
+                        <%-- #region end--%>
+                    </div>
+                    <!--================================-->
+                    <!--End Navbar Dropdown-->
+
+                </div>
+            </header>
+            <!--===================================================-->
+            <!--END NAVBAR-->
+
+            <div class="boxed" id="main_page_body">
+
+                <!--CONTENT CONTAINER-->
+                <!--===================================================-->
+                <div id="content-container">
+                    <div id="page-head" class="no-print">
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder_Header" runat="server">
+                        </asp:ContentPlaceHolder>
+
+
+                    </div>
+
+
+
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Body" runat="server">
+                    </asp:ContentPlaceHolder>
+
+                </div>
+
+                <!--Left ASIDE-->
+                <!--===================================================-->
+                <aside id="aside-container" class="aside-fixed">
+                    <div id="aside" class="aside">
+                        <div class="nano">
+                            <div class="nano-content">
+
+
+                                <ul class="nav nav-tabs nav-justified">
+                                    <li class="active" id="menu_system">
+                                        <a href="#demo-asd-tab-2" data-toggle="tab">
+                                            <i class="demo-pli-information   icon-fw"></i>Option
+                                        </a>
+                                    </li>
+                                 <%--   <li id="menu_system_setting">
+                                        <a href="#demo-asd-tab-3" data-toggle="tab">
+                                            <i class="demo-pli-wrench  icon-fw"></i>Info
+                                        </a>
+                                    </li>--%>
+                                </ul>
+                                <div class="tab-content" id="setting_tab">
+                                    <div class="tab-pane fade in active" id="demo-asd-tab-2">
+                                        <p class="pad-all text-main text-sm text-uppercase text-bold">Additional Actions</p>
+                                        <div class="list-group bg-trans">
+                                            <asp:ContentPlaceHolder ID="cph_slider_general_bar" runat="server">
+                                            </asp:ContentPlaceHolder>
+                                        </div>
+                                        <hr>
+                                        <%--<div class="pad-hor">
+                                            <p>
+                                                Shortcut Key 
+                                            </p>
+                                            <small><em>Ctrl+S : Save record.</em></small><br />
+                                            <small><em>Ctrl+F : Refresh.</em></small><br />
+                                            <small><em>Ctrl+D : New Document</em></small><br />
+                                            <small><em>Ctrl+B : Back</em></small>
+                                        </div>--%>
+
+                                    </div>
+
+                                   <%-- <div class="tab-pane fade " id="demo-asd-tab-3">
+                                        <p class="pad-all text-main text-sm text-uppercase text-bold">
+                                            Help Center
+                                        </p>
+                                        <div class="list-group bg-trans">
+                                            <%--            <a href="roles" class="list-group-item">
+                                                <div class="media-left pos-rel">
+                                                    <i class="ion-wand icon-2x"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-main">Contact us</p>
+                                                </div>
+                                            </a>--%>
+                                      <%--  </div>
+
+
+                                    </div>--%>
+                                    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+                                    <!--Third tab (Settings)-->
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+                <!--===================================================-->
+                <!--END Left ASIDE-->
+
+
+                <!--MAIN NAVIGATION-->
+                <!--===================================================-->
+                <nav id="mainnav-container">
+                    <div id="mainnav">
+
+
+                        <!--Menu-->
+                        <!--================================-->
+                        <div id="mainnav-menu-wrap">
+                            <div class="nano">
+                                <div class="nano-content">
+
+                                    <!--Profile Widget-->
+                                    <!--================================-->
+                                    <div id="mainnav-profile" class="mainnav-profile">
+                                        <div class="profile-wrap text-center">
+                                            <div class="pad-btm" style="display: none;">
+                                                <img class="img-circle img-md" src='<%= ResolveUrl("../../../img/platform/doctor.jpg")%>' style="width: 150px; height: 150px;" alt="Profile Picture">
+                                            </div>
+                                         <%--   <a href="#profile-nav" class="box-block" data-toggle="collapse" aria-expanded="false">
+                                              <%--  <span class="pull-right dropdown-toggle">
+                                                    <i class="dropdown-caret"></i>
+                                                </span>--%>
+                                           <%--     <span class="mnp-desc user">Staff Name....</span>
+                                                <br />
+                                                <span class="mnp-desc usercompany"></span>
+                                            </a>--%>
+                                        </div>
+                                        <div id="profile-nav" class="collapse list-group bg-trans" style="display:none;">
+
+                                            <a href="changepassword" class="list-group-item" id="menu_system_change_password">
+                                                <i class="demo-pli-gear icon-lg icon-fw"></i>&nbsp;Change password
+                                            </a>
+                                            <%--    <a href="#" class="list-group-item">
+                                                <i class="demo-pli-information icon-lg icon-fw"></i>Help
+                                            </a>--%>
+                                        </div>
+                                    </div>
+
+
+                                    <!--Shortcut buttons-->
+                                    <!--================================-->
+                                    <div id="mainnav-shortcut" class="hidden">
+                                        <ul class="list-unstyled shortcut-wrap">
+                                            <li class="col-xs-3" data-content="My Profile">
+                                                <a class="shortcut-grid" href="#">
+                                                    <div class="icon-wrap icon-wrap-sm icon-circle bg-mint">
+                                                        <i class="demo-pli-male"></i>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="col-xs-3" data-content="Messages">
+                                                <a class="shortcut-grid" href="#">
+                                                    <div class="icon-wrap icon-wrap-sm icon-circle bg-warning">
+                                                        <i class="demo-pli-speech-bubble-3"></i>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="col-xs-3" data-content="Activity">
+                                                <a class="shortcut-grid" href="#">
+                                                    <div class="icon-wrap icon-wrap-sm icon-circle bg-success">
+                                                        <i class="demo-pli-thunder"></i>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="col-xs-3" data-content="Lock Screen">
+                                                <a class="shortcut-grid" href="#">
+                                                    <div class="icon-wrap icon-wrap-sm icon-circle bg-purple">
+                                                        <i class="demo-pli-lock-2"></i>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <!--================================-->
+                                    <!--End shortcut buttons-->
+
+
+                                    <ul id="mainnav-menu" class="list-group">
+
+
+                                        <li class="list-header">Main Menu </li>
+
+
+
+                                        <asp:ContentPlaceHolder ID="ContentPlaceHolder_SliderMenu" runat="server">
+                                        </asp:ContentPlaceHolder>
+                                        <asp:ContentPlaceHolder ID="ContentPlaceHolder_SliderOrderMenu" runat="server">
+                                        </asp:ContentPlaceHolder>
+                                        <asp:ContentPlaceHolder ID="ContentPlaceHolder_SlideEMRMenu" runat="server">
+                                        </asp:ContentPlaceHolder>
+                                        <li>
+                                            <a id="logoutHref" class="list-group-item" onclick="logout();" style="cursor:pointer">
+
+                                                <i class="ion-locked" style="font-size: 19px;margin-right: -1%; " ></i>
+                                                <span class="menu-title">Log out</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+
+                                    <div class="mainnav-widget">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--================================-->
+                        <!--End menu-->
+                        <div class="modal fade" id="dialogBox_Detail_Form1" role="dialog" tabindex="-1" aria-labelledby="demo-default-modal" aria-hidden="true">
+                            <div class="modal-dialog modal-lg">
+                                <div class="modal-content">
+
+                                    <!--Modal header-->
+                                    <div class="modal-header">
+                                        <h4 class="modal-title" data-translate="">System User Profile - Information</h4>
+                                        <div class="pull-right">
+                                            <button type="button" class="close" data-dismiss="modal"><i class="pci-cross pci-circle"></i></button>
+                                        </div>
+
+                                    </div>
+
+                                    <!--Modal body-->
+                                    <div class="modal-body">
+
+                                        <div class="row">
+                                            <div class="col-md-3">
+                                                <div id="mainnav-profile1" class="mainnav-profile">
+                                                    <div class="panel-body1 text-center panel-success">
+                                                        <div class="pad-btm">
+                                                            <%--   <img class="img-circle img-lg" src='<%= ResolveUrl("../../../img/profile-photos/5.png")%>' alt="Profile Picture">--%>
+                                                        </div>
+                                                        <a href="#profile-nav" class="box-block" data-toggle="collapse" aria-expanded="false"></a>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                            <div class="col-md-9">
+
+                                                <form class="form-horizontal">
+                                                    <input type="hidden" id="tb_id" value="" />
+                                                    <div class="form-group">
+                                                        <label for="tb_name" class="col-md-2 control-label" style="text-align: left;">Name &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp:</label>
+                                                        <div class="col-md-4">
+                                                            <p style="margin-top: 8px; color: #1964bc" id="tb_name"></p>
+                                                        </div>
+
+                                                        <label for="tb_code" class="col-md-2 control-label" style="text-align: left;">User Code&nbsp&nbsp&nbsp&nbsp&nbsp :</label>
+                                                        <div class="col-md-3">
+                                                            <p style="margin-top: 8px; color: #1964bc" id="tb_code"></p>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="form-group">
+                                                        <label for="tb_role" class="col-md-2 control-label" style="text-align: left;">User Role&nbsp&nbsp&nbsp&nbsp :</label>
+                                                        <div class="col-md-4">
+                                                            <p style="margin-top: 8px; color: #1964bc" id="tb_user_role"></p>
+                                                        </div>
+
+
+
+
+
+                                                        <label for="tb_user_email" class="col-md-2 control-label" style="text-align: left;">Email &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp :</label>
+                                                        <div class="col-md-3">
+                                                            <p style="margin-top: 8px; color: #1964bc" id="tb_user_email"></p>
+                                                        </div>
+
+                                                    </div>
+
+
+                                                    <div class="form-group">
+                                                        <label for="tb_user_type" class="col-md-2 control-label" style="text-align: left;">User Type&nbsp&nbsp&nbsp&nbsp :</label>
+                                                        <div class="col-md-4">
+                                                            <p style="margin-top: 8px; color: #1964bc" id="tb_user_type"></p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <label for="tb_org_name" class="col-md-2 control-label" style="text-align: left;">Org Name&nbsp&nbsp&nbsp&nbsp :</label>
+                                                        <div class="col-md-9">
+                                                            <p style="margin-top: 8px; color: #1964bc" id="tb_org_name"></p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <label for="tb_contact_info" class="col-md-2 control-label" style="text-align: left">Contact Info&nbsp :</label>
+                                                        <div class="col-md-9">
+                                                            <p style="margin-top: 8px; color: #1964bc" id="tb_contact_info"></p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <label for="tb_note" class="col-md-2 control-label" style="text-align: left">Note&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp :</label>
+                                                        <div class="col-md-9">
+                                                            <p style="margin-top: 8px; color: #1964bc" id="tb_note"></p>
+                                                        </div>
+                                                    </div>
+
+                                                </form>
+                                            </div>
+
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+
+
+
+                    </div>
+                </nav>
+                <!--===================================================-->
+                <!--END MAIN NAVIGATION-->
+
+            </div>
+
+            <!-- FOOTER -->
+            <!--===================================================-->
+            <footer id="footer" class="no-print">
+                <div class="hide-fixed pull-right pad-rgt">
+                <%--    <input type="checkbox" id="chk_single_page" class="magic-checkbox single" checked />
+                    <label class="single-check" for="chk_single_page">Single Page</label>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+                    <label id="footerPJName">San Thaw Dar Hospital  Management System (V 4.0.2)</label>--%>
+                </div>
+                <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+                <!-- Remove the class "show-fixed" and "hide-fixed" to make the content always appears. -->
+                <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+       <%--         <p class="pad-lft">&#0169; <span id="year"></span> SYSTEMATIC Business Solution Co.,Ltd. 
+                    <span class="" style="font-size:15px;margin-left:50px;">
+                        <i class="ion-person" style="padding-right:5px;"></i>
+                        <span id="lbl_user_name" onclick="gotoChangepw(); return true;" style="cursor:pointer;">
+                        </span>
+                    </span>
+                </p>--%>
+
+
+
+            </footer>
+            <!--===================================================-->
+            <!-- END FOOTER -->
+
+
+            <!-- SCROLL PAGE BUTTON -->
+            <!--===================================================-->
+            <button class="scroll-top btn">
+                <i class="pci-chevron chevron-up"></i>
+            </button>
+            <!--===================================================-->
+        </div>
+
+        <%--Error Message Box--%>
+        <div class="modal fade" id="dialogBox_Error" role="dialog" tabindex="-1" aria-labelledby="demo-default-modal" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal"><i class="pci-cross pci-circle"></i></button>
+                        <h4 class="modal-title">Sorry, we face some difficulty. Please inform to us. Thanks!</h4>
+                    </div>
+                    <div class="modal-body">
+                        <textarea placeholder="Message" rows="13" class="form-control" id="error_box_message"></textarea>
+                    </div>
+                    <!--Modal footer-->
+                    <div class="modal-footer">
+                        <button data-dismiss="modal" class="btn btn-default" type="button">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <%--Confirmation Box--%>
+        <div class="modal fade zawgi-font" id="div_confirmations" tabindex="-1" role="dialog" aria-hidden="true" style="display: none;">
+            <div class="modal-dialog modal-md" style="border: 1px solid silver;">
+                <div class="modal-content">
+                    <div class="modal-header text-center">
+                        <h4 class="modal-title" id="ComfirmAlert">One question<i class="fa   fa-question " style="font-size: 15px;"></i></h4>
+                    </div>
+                    <div class="modal-body" style="text-align: center;">
+                        <p id="confirmation_messages" class="messagbox-font"></p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" id="btn_confirmation_yess" class="btn btn-danger  btn-rounded  btn-labeled"><i class="btn-label ion-checkmark"></i>Yes</button>
+                        <button type="button" class="btn btn-primary  btn-rounded  btn-labeled" id="btn_confirmation_no" data-dismiss="modal"><i class="btn-label ion-checkmark"></i>No</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal fade zawgi-font" id="div_confirmations1" tabindex="-1" role="dialog" aria-hidden="true" style="display: none;">
+            <div class="modal-dialog modal-md" style="border: 1px solid silver;">
+                <div class="modal-content">
+                    <div class="modal-header text-center">
+                        <h4 class="modal-title" id="ComfirmAlert1">Warning <i class="fa  fa-exclamation-triangle" style="font-size: 15px;"></i></h4>
+                    </div>
+                    <div class="modal-body" style="text-align: center;">
+                        <p id="confirmation_messages2" class="messagbox-font"></p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" id="btn_confirmation_yes" class="btn btn-danger  btn-rounded  btn-labeled"><i class="btn-label ion-checkmark"></i>Yes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+    <script src='<%= ResolveUrl("../../../plugins/jquery-ui/jquery-ui.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../js/bootstrap.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../js/nifty.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../plugins/bootstrap-timepicker/bootstrap-timepicker.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../plugins/bootstrap-datepicker/bootstrap-datepicker.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../plugins/datatables/media/js/jquery.dataTables.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../plugins/cookie/jquery.cookie.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../plugins/toastr/toastr.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../plugins/moment/moment.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../plugins/systematic/jquery.systematic.common.js")%>'></script>
+    <link href='<%= ResolveUrl("../../../plugins/period_picker.5.4.2.pro/jquery.periodpicker.min.css")%>' rel="stylesheet" />
+    <script src='<%= ResolveUrl("../../../plugins/period_picker.5.4.2.pro/jquery.periodpicker.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../plugins/switchery/switchery.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../plugins/jquery-loading/jquery.loading.min.js")%>'></script>
+    <script src='<%= ResolveUrl("../../../js/demo/nifty-demo.min.js")%>'></script>
+    <script src='<%= ResolveUrl("FullFrameMaster.js")%>'></script>
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_JS" runat="server">
+    </asp:ContentPlaceHolder>
+</body>
+</html>

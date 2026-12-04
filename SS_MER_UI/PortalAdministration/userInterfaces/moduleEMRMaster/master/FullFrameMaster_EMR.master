@@ -1,0 +1,184 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/PortalAdministration/userInterfaces/moduleSystem/masterFiles/FullFrameMaster.Master" AutoEventWireup="true" CodeBehind="FullFrameMaster_EMR.master.cs" Inherits="SS_MER_UI.PortalAdministration.userInterfaces.moduleEMRMaster.master.Master_EMR" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder_CSS" runat="server">
+    <style>
+        .btn-info, .btn-info:focus {
+            background-color: #0ab1fc;
+            border-color: #03a9f4 !important;
+            color: #fff;
+            width: 85px;
+        }
+
+        .sub-menu-title {
+            color: #3c4045;
+            font-weight: bold;
+            font-size: 15px;
+            margin-left: 24px;
+            margin-top: 15px;
+            margin-bottom: 14px;
+        }
+
+        .sub-menu-child {
+            border-left: 1px dashed;
+            margin-left: 25px;
+        }
+
+            .sub-menu-child li a {
+                padding-left: 15px !important;
+            }
+
+        /*.menucrumb li button{
+            font-size:16px;
+            font-family:'Segoe UI';
+        }*/
+
+        /*.navbar-top-links:last-child li:first-child{
+            margin-top:5px!important;
+        }*/
+
+        #mainnav-menu i {
+            padding: 0px !important;
+        }
+
+        #navbar .btn-success, #navbar .btn-success:focus {
+            background: #70bf14 !important;
+        }
+        /* Main menu card */
+.menu-card {
+    border-left: 4px solid #1976d2;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+/* Header styling */
+.menu-header {
+    display: flex;
+    align-items: center;
+    padding: 10px 14px;
+    font-weight: 600;
+    color: #333;
+    text-decoration: none;
+    background: #f8f9fa;
+    transition: all 0.2s ease-in-out;
+}
+.menu-header:hover {
+    background: #eaf3ff;
+    color: #1976d2;
+}
+
+.menu-icon {
+    margin-right: 10px;
+    font-size: 18px;
+    color: #1976d2;
+}
+.menu-text {
+    flex: 1;
+}
+
+/* Submenu */
+.submenu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background: #fcfcfc;
+}
+.submenu-group {
+    margin: 6px 0;
+    border-top: 1px dashed #ddd;
+}
+.submenu-title {
+    padding: 8px 16px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #888;
+    text-transform: uppercase;
+}
+.submenu-items {
+    list-style: none;
+    padding-left: 20px;
+}
+.submenu-link {
+    display: block;
+    padding: 6px 12px;
+    color: #444;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+.submenu-link:hover {
+    background: #f0f6ff;
+    color: #1976d2;
+}
+
+    </style>
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_CSS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+
+<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder_Header" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Header" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content4" ContentPlaceHolderID="ContentPlaceHolder_Body" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Body" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content5" ContentPlaceHolderID="cph_slider_general_bar" runat="server">
+    <asp:ContentPlaceHolder ID="cph_slider_general_bar" runat="server">
+    </asp:ContentPlaceHolder>
+
+</asp:Content>
+
+
+<asp:Content ID="Content9" ContentPlaceHolderID="ContentPlaceHolder_headLogo" runat="server">
+
+    <div class="brand-title">
+        <img src='<%= ResolveUrl("../../../img/profile-photos/Logo.jpg")%>' alt="..." loading="lazy" style="height: 42px; margin-top: 9px; margin-left: 0px;" class="brand-icon img-responsive">
+    </div>
+</asp:Content>
+
+
+<asp:Content ID="Content8" ContentPlaceHolderID="ContentPlaceHolder_top_menu" runat="server">
+
+    <asp:ContentPlaceHolder ID="ContentPlaceTitle" runat="server">
+    </asp:ContentPlaceHolder>
+
+
+   
+</asp:Content>
+<asp:Content ID="Content6" ContentPlaceHolderID="ContentPlaceHolder_SliderMenu" runat="server">
+
+
+      <li> <div id="minierp_menus_permission"></div></li>
+    
+    <li>
+                                            <a href="#" id="" class="list-group-item">
+                                                <i class="ion-chatbubbles"></i>
+                                                <span class="menu-title">မြန်မာ&nbsp; 
+                                                    <input type="checkbox" class="js-switch" id="cb_lang_mm" />
+                                                </span>
+                                            </a>
+                                        </li>
+  
+        </ul>
+    </li>
+
+
+
+</asp:Content>
+<asp:Content ID="Content7" ContentPlaceHolderID="ContentPlaceHolder_JS" runat="server">
+    <script src='<%= ResolveUrl("noti.js")%>'></script>
+    <script>
+          
+    </script>
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_JS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+

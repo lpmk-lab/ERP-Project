@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 22.5, 11.5" name="LINQ_System">
+  <DataContextMoniker Name="/LINQ_SystemDataContext" />
+  <nestedChildShapes>
+    <classShape Id="690e2291-1b92-4d15-b7fe-b29004b306f6" absoluteBounds="13, 0.625, 2, 2.3478011067708326">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SysRunningNo" />
+      <nestedChildShapes>
+        <elementListCompartment Id="11cf3595-7956-4c65-82ff-ac012a5ca3be" absoluteBounds="13.015, 1.085, 1.9700000000000002, 1.7878011067708333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0a821cc1-cde9-43a5-9011-2bb4aa0594cc" absoluteBounds="15.5, 1, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SYS_Config" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3c539569-a030-4d58-ab01-eef2a4bdd729" absoluteBounds="15.515, 1.46, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="326bac13-34f5-409b-a05b-5d998b5bc6e3" absoluteBounds="18, 0.5, 2, 3.1170068359375">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SYS_EmailTemplate" />
+      <nestedChildShapes>
+        <elementListCompartment Id="868cf892-2cda-44e3-b3b7-8a0154947468" absoluteBounds="18.015, 0.96, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8c3c0fad-9bd7-45d5-8050-9ef2de61820d" absoluteBounds="18, 4.125, 2, 3.5016097005208326">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SYS_EmailTemplateView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c6329b4f-7580-4748-aeba-dea5bda29536" absoluteBounds="18.015, 4.585, 1.9700000000000002, 2.941609700520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d3aee124-7e0a-413a-b5ba-70d922cee900" absoluteBounds="2.75, 0.5, 2, 2.9247054036458331">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SysProgram" />
+      <nestedChildShapes>
+        <elementListCompartment Id="835f2e42-eadd-4fd8-b268-246acf88bbe3" absoluteBounds="2.7649999999999997, 0.96, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f7c80294-f50c-4973-a1dd-97fdb5d08038" absoluteBounds="2.75, 3.625, 2, 4.2708154296875">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SysProgramView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="005f3934-f425-4b2c-abc8-4d031889e25c" absoluteBounds="2.7649999999999997, 4.085, 1.9700000000000002, 3.7108154296875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c8df2adc-c3e0-4859-8c69-9c64041f37a7" absoluteBounds="5.125, 4.5, 2, 4.0785139973958326">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SysUserProgramView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ab7b669b-c2b7-4ec4-bbc0-78c8d3e0f515" absoluteBounds="5.14, 4.96, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8be43f33-7041-4cd9-9411-a7e9544ce054" absoluteBounds="5.125, 0.5, 2, 3.8862125651041666">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SysUserProgram" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8cae08d4-8a9d-43e4-93b1-1d476e039b23" absoluteBounds="5.14, 0.96, 1.9700000000000002, 3.3262125651041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="dd7de411-42a6-4ba6-8068-277cc87785c1" absoluteBounds="0.5, 0.5, 2, 4.6554182942708326">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SysUser" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3be2cef7-69a5-496d-8333-60001e5c9a2f" absoluteBounds="0.515, 0.96, 1.9700000000000002, 4.095418294270833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5b48f898-fa14-4a63-844a-4139fdeea390" absoluteBounds="0.625, 5.5, 2, 5.8092268880208326">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SysUserView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="39fdc072-f576-48a0-af17-daeaaabde615" absoluteBounds="0.64, 5.96, 1.9700000000000002, 5.249226888020833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="af7f1ee9-225e-4c5d-9935-95ba962f10e0" absoluteBounds="7.375, 0.625, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SysLog" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ac292d79-2c1a-4a8f-b630-316462dcbb53" absoluteBounds="7.3900000000000006, 1.085, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2249582e-b34d-406f-83c8-f5dceb9735e6" absoluteBounds="10, 0.625, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SysLogItem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fae8709d-b09a-4b8f-b3da-d64526460664" absoluteBounds="10.015, 1.085, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c6b6a9a9-7aeb-41f8-bae8-98ab6b7c75a5" absoluteBounds="7.75, 2.75, 2, 1.9631982421875">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SysLogView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5f36b096-953c-40b7-bbec-124537185946" absoluteBounds="7.7650000000000006, 3.21, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1db264e2-bf5b-4cd9-908c-a7d7554be032" absoluteBounds="10.375, 2.625, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SysLogItemView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0a92166c-0fe6-4294-897f-0295d2a8a7df" absoluteBounds="10.39, 3.085, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a548b631-69e0-45d7-851f-c25fab528cca" absoluteBounds="20.25, 0.5, 2, 3.1170068359375">
+      <DataClassMoniker Name="/LINQ_SystemDataContext/SysImage" />
+      <nestedChildShapes>
+        <elementListCompartment Id="dc7e0664-ac0e-4b36-84bc-69322e582dfb" absoluteBounds="20.265, 0.96, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

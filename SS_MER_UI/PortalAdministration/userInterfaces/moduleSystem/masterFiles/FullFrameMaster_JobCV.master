@@ -1,0 +1,344 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/PortalAdministration/userInterfaces/moduleSystem/masterFiles/FullFrameMaster.Master" AutoEventWireup="true" CodeBehind="FullFrameMaster_JobCV.master.cs" Inherits="SS_MER_UI.PortalAdministration.userInterfaces.moduleSystem.masterFiles.FullFrameMaster_JobCV" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder_CSS" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_CSS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder_Header" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Header" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+
+
+<asp:Content ID="Content9" ContentPlaceHolderID="ContentPlaceHolder_headLogo" runat="server">
+     <img src='<%= ResolveUrl("../../../img/profile-photos/checkin.png")%>' alt="Smart Production" style="height: 45px; margin-top: 8px; margin-left: 10px;" class="brand-icon img-responsive">
+                            <div class="brand-title">
+                                <span class="brand-text ">checkin.com.mm</span>
+                            </div>
+    </asp:Content>
+
+
+<asp:Content ID="Content8" ContentPlaceHolderID="ContentPlaceHolder_top_menu" runat="server">
+      <li class="dropdown">
+                                <a href="#" data-toggle="dropdown" class="dropdown-toggle" id="nav_maintenance">My Company
+                                </a>
+                                <div class="dropdown-menu scrollable-menu dropdown-menu-md">
+                                    <ul class="head-list">
+
+                                        <li>
+                                            <a class="media" href="company">
+                                                <div class="media-left">
+                                                    <i class="ti-home"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Company Info</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="checkin">
+                                                <div class="media-left">
+                                                    <i class="ti-alarm-clock"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Daily Checkin</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+
+                                        <li class="divider" style="border-bottom: 1px solid rgba(0, 0, 0, 0.07); margin: 8px 0; background-color: transparent"></li>
+                                        <li>
+                                            <a class="media" href="staff">
+                                                <div class="media-left">
+                                                    <i class="ti-user"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Our Staffs</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="schedule">
+                                                <div class="media-left">
+                                                    <i class="ti-time"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Our Schedules</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="places">
+                                                <div class="media-left">
+                                                    <i class="ti-map-alt"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Our Places</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+
+
+
+                                    </ul>
+
+                                </div>
+                            </li>
+                            <li class="dropdown" style="display: block">
+                                <a href="#" data-toggle="dropdown" class="dropdown-toggle" id="nav_ecom">E-Commerce
+                                </a>
+                                <div class="dropdown-menu scrollable-menu dropdown-menu-md">
+                                    <ul class="head-list">
+
+
+                                        <li>
+                                            <a class="media" href="products">
+                                                <div class="media-left">
+                                                    <i class="ti-medall"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">My Products</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="brands">
+                                                <div class="media-left">
+                                                    <i class="ion-checkmark"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">My Brands</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="divider" style="border-bottom: 1px solid rgba(0, 0, 0, 0.07); margin: 8px 0; background-color: transparent"></li>
+
+                                        <li>
+                                            <a class="media" href="maincategories">
+                                                <div class="media-left">
+                                                    <i class="ti-thumb-up"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Main Category</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="productgroups">
+                                                <div class="media-left">
+                                                    <i class="ti-stats-up"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Product Group</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="customers">
+                                                <div class="media-left">
+                                                    <i class="ion-university"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Customer</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="reviews">
+                                                <div class="media-left">
+                                                    <i class="ion-university"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Customer Review</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="favourite">
+                                                <div class="media-left">
+                                                    <i class="ion-university"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Customer Favourite</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+
+                                    </ul>
+
+
+                                </div>
+                            </li>
+                            <li class="dropdown" style="display: block">
+                                <a href="#" data-toggle="dropdown" class="dropdown-toggle" id="nav_jobcv">Job CV
+                                </a>
+                                <!--Notification dropdown menu-->
+                                <div class="dropdown-menu scrollable-menu dropdown-menu-md">
+                                    <ul class="head-list">
+
+                                        <li>
+                                            <a class="media" href="jobcv">
+                                                <div class="media-left">
+                                                    <i class="ti-thumb-up"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Job CV</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="jobca">
+                                                <div class="media-left">
+                                                    <i class="ti-menu-alt"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Job Category</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="media" href="seeker">
+                                                <div class="media-left">
+                                                    <i class="ti-user"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Job Seeker</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="media" href="jobapply">
+                                                <div class="media-left">
+                                                    <i class="ti-face-smile"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Job Apply</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+
+                                        <li class="divider" style="border-bottom: 1px solid rgba(0, 0, 0, 0.07); margin: 8px 0; background-color: transparent"></li>
+
+                                        <li>
+                                            <a class="media" href="answer">
+                                                <div class="media-left">
+                                                    <i class="ti-thumb-up"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Answer</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="media" href="answeritem">
+                                                <div class="media-left">
+                                                    <i class="ti-thumb-up"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Answer Item</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="survey">
+                                                <div class="media-left">
+                                                    <i class="ti-zoom-out"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Survey</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="survey_item">
+                                                <div class="media-left">
+                                                    <i class="ti-ruler-pencil"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Survey Item</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="media" href="suggestion">
+                                                <div class="media-left">
+                                                    <i class="ti-comment"></i>
+                                                </div>
+                                                <div class="media-body">
+                                                    <p class="mar-no text-nowrap text-main text-semibold">Suggestion</p>
+
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+
+                                </div>
+                            </li>
+    </asp:Content>
+<asp:Content ID="Content4" ContentPlaceHolderID="ContentPlaceHolder_Body" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_Body" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content5" ContentPlaceHolderID="cph_slider_general_bar" runat="server">
+    <asp:ContentPlaceHolder ID="cph_slider_general_bar" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+<asp:Content ID="Content6" ContentPlaceHolderID="ContentPlaceHolder_SliderMenu" runat="server">
+    <li class="" id="menu_job">
+        <a href="#">
+            <i class="ion-stats-bars"></i>
+            <span class="menu-title">Job CV</span>
+            <i class="arrow"></i>
+        </a>
+        <!--Submenu-->
+        <ul class="collapse" id="menu_jobcv_group">
+
+            <li class="list-divider"></li>
+            <li id="menu_jobcv"><a href="jobcv"><span data-translate="">Job CV</span></a></li>
+            <li id="menu_jobca"><a href="jobca"><span data-translate="">Job Category</span></a></li>
+            <li id="menu_seeker"><a href="seeker"><span data-translate="">Job Seeker</span></a></li>
+            <li id="menu_jobapply"><a href="jobapply"><span data-translate="">Job Apply</span></a></li>
+            <li class="list-divider"></li>
+            <li id="menu_survey"><a href="survey"><span data-translate="">Survey</span></a></li>
+            <li id="menu_surveyitem"><a href="survey_item"><span data-translate="">Survey Item</span></a></li>
+            <li id="menu_suggestion"><a href="suggestion"><span data-translate="">Suggestion</span></a></li>
+            <li id="menu_answer"><a href="answer"><span data-translate="">Answer</span></a></li>
+            <li id="menu_answeritem"><a href="answeritem"><span data-translate="">Answer Item</span></a></li>
+            
+        </ul>
+
+
+
+    </li>
+</asp:Content>
+<asp:Content ID="Content7" ContentPlaceHolderID="ContentPlaceHolder_JS" runat="server">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder_JS" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>

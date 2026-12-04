@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="Do_Attendance_Excel_Import">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ExcelRowData" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="companyid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="RequestID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Do_Attendance_Excel_ImportResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Do_Attendance_Excel_ImportResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Do_Attendance_StockIn_Excel_Import">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ExcelRowData" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="companyid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="RequestID" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Do_Attendance_StockIn_Excel_ImportResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Do_Attendance_StockIn_Excel_ImportResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="string" nillable="true" type="s:string" />
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="Do_Attendance_Excel_ImportSoapIn">
+    <wsdl:part name="parameters" element="tns:Do_Attendance_Excel_Import" />
+  </wsdl:message>
+  <wsdl:message name="Do_Attendance_Excel_ImportSoapOut">
+    <wsdl:part name="parameters" element="tns:Do_Attendance_Excel_ImportResponse" />
+  </wsdl:message>
+  <wsdl:message name="Do_Attendance_StockIn_Excel_ImportSoapIn">
+    <wsdl:part name="parameters" element="tns:Do_Attendance_StockIn_Excel_Import" />
+  </wsdl:message>
+  <wsdl:message name="Do_Attendance_StockIn_Excel_ImportSoapOut">
+    <wsdl:part name="parameters" element="tns:Do_Attendance_StockIn_Excel_ImportResponse" />
+  </wsdl:message>
+  <wsdl:message name="Do_Attendance_Excel_ImportHttpGetIn">
+    <wsdl:part name="ExcelRowData" type="s:string" />
+    <wsdl:part name="companyid" type="s:string" />
+    <wsdl:part name="RequestID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="Do_Attendance_Excel_ImportHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="Do_Attendance_StockIn_Excel_ImportHttpGetIn">
+    <wsdl:part name="ExcelRowData" type="s:string" />
+    <wsdl:part name="companyid" type="s:string" />
+    <wsdl:part name="RequestID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="Do_Attendance_StockIn_Excel_ImportHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="Do_Attendance_Excel_ImportHttpPostIn">
+    <wsdl:part name="ExcelRowData" type="s:string" />
+    <wsdl:part name="companyid" type="s:string" />
+    <wsdl:part name="RequestID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="Do_Attendance_Excel_ImportHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="Do_Attendance_StockIn_Excel_ImportHttpPostIn">
+    <wsdl:part name="ExcelRowData" type="s:string" />
+    <wsdl:part name="companyid" type="s:string" />
+    <wsdl:part name="RequestID" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="Do_Attendance_StockIn_Excel_ImportHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:portType name="WebService_MstExcelImportSoap">
+    <wsdl:operation name="Do_Attendance_Excel_Import">
+      <wsdl:input message="tns:Do_Attendance_Excel_ImportSoapIn" />
+      <wsdl:output message="tns:Do_Attendance_Excel_ImportSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Do_Attendance_StockIn_Excel_Import">
+      <wsdl:input message="tns:Do_Attendance_StockIn_Excel_ImportSoapIn" />
+      <wsdl:output message="tns:Do_Attendance_StockIn_Excel_ImportSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="WebService_MstExcelImportHttpGet">
+    <wsdl:operation name="Do_Attendance_Excel_Import">
+      <wsdl:input message="tns:Do_Attendance_Excel_ImportHttpGetIn" />
+      <wsdl:output message="tns:Do_Attendance_Excel_ImportHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Do_Attendance_StockIn_Excel_Import">
+      <wsdl:input message="tns:Do_Attendance_StockIn_Excel_ImportHttpGetIn" />
+      <wsdl:output message="tns:Do_Attendance_StockIn_Excel_ImportHttpGetOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="WebService_MstExcelImportHttpPost">
+    <wsdl:operation name="Do_Attendance_Excel_Import">
+      <wsdl:input message="tns:Do_Attendance_Excel_ImportHttpPostIn" />
+      <wsdl:output message="tns:Do_Attendance_Excel_ImportHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Do_Attendance_StockIn_Excel_Import">
+      <wsdl:input message="tns:Do_Attendance_StockIn_Excel_ImportHttpPostIn" />
+      <wsdl:output message="tns:Do_Attendance_StockIn_Excel_ImportHttpPostOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WebService_MstExcelImportSoap" type="tns:WebService_MstExcelImportSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Do_Attendance_Excel_Import">
+      <soap:operation soapAction="http://tempuri.org/Do_Attendance_Excel_Import" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Do_Attendance_StockIn_Excel_Import">
+      <soap:operation soapAction="http://tempuri.org/Do_Attendance_StockIn_Excel_Import" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebService_MstExcelImportSoap12" type="tns:WebService_MstExcelImportSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Do_Attendance_Excel_Import">
+      <soap12:operation soapAction="http://tempuri.org/Do_Attendance_Excel_Import" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Do_Attendance_StockIn_Excel_Import">
+      <soap12:operation soapAction="http://tempuri.org/Do_Attendance_StockIn_Excel_Import" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebService_MstExcelImportHttpGet" type="tns:WebService_MstExcelImportHttpGet">
+    <http:binding verb="GET" />
+    <wsdl:operation name="Do_Attendance_Excel_Import">
+      <http:operation location="/Do_Attendance_Excel_Import" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Do_Attendance_StockIn_Excel_Import">
+      <http:operation location="/Do_Attendance_StockIn_Excel_Import" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebService_MstExcelImportHttpPost" type="tns:WebService_MstExcelImportHttpPost">
+    <http:binding verb="POST" />
+    <wsdl:operation name="Do_Attendance_Excel_Import">
+      <http:operation location="/Do_Attendance_Excel_Import" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Do_Attendance_StockIn_Excel_Import">
+      <http:operation location="/Do_Attendance_StockIn_Excel_Import" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WebService_MstExcelImport">
+    <wsdl:port name="WebService_MstExcelImportSoap" binding="tns:WebService_MstExcelImportSoap">
+      <soap:address location="http://localhost:4000/Modules/EMR/WebServices/WebService_MstExcelImport.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebService_MstExcelImportSoap12" binding="tns:WebService_MstExcelImportSoap12">
+      <soap12:address location="http://localhost:4000/Modules/EMR/WebServices/WebService_MstExcelImport.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebService_MstExcelImportHttpGet" binding="tns:WebService_MstExcelImportHttpGet">
+      <http:address location="http://localhost:4000/Modules/EMR/WebServices/WebService_MstExcelImport.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebService_MstExcelImportHttpPost" binding="tns:WebService_MstExcelImportHttpPost">
+      <http:address location="http://localhost:4000/Modules/EMR/WebServices/WebService_MstExcelImport.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

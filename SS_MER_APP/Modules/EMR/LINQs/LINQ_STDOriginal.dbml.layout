@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 15.75, 14.125" name="LINQ_STDOriginal">
+  <DataContextMoniker Name="/LINQ_STDOriginalDataContext" />
+  <nestedChildShapes>
+    <classShape Id="4f971c4d-51da-4e15-a605-20ad86324927" absoluteBounds="2.375, 1, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/LINQ_STDOriginalDataContext/Mst_Brandnew" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9e90b5e6-42b3-4ba2-bd9b-9d7e81a7039b" absoluteBounds="2.3899999999999997, 1.46, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a6d2ef36-cbb1-4c5a-aa18-433df35b530b" absoluteBounds="2.375, 4.625, 2, 7.3476383463541657">
+      <DataClassMoniker Name="/LINQ_STDOriginalDataContext/Mst_Itemnew" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4aa3172e-34ab-4fe8-9f3d-d0551e451126" absoluteBounds="2.3899999999999997, 5.085, 1.9700000000000002, 6.7876383463541661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2be1faa1-389a-490b-b45b-9370d1adf7de" absoluteBounds="5.625, 4.375, 2, 9.4629541015625">
+      <DataClassMoniker Name="/LINQ_STDOriginalDataContext/Mst_ItemnewView" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ca77fd1d-7e3a-4561-89fa-33160baf1d75" absoluteBounds="5.64, 4.835, 1.9700000000000002, 8.9029541015625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8a7b4aa6-86fa-4ce6-bd78-8314ec9da85a" absoluteBounds="8.625, 1, 2, 5.6169254557291657">
+      <DataClassMoniker Name="/LINQ_STDOriginalDataContext/Mst_Customernew" />
+      <nestedChildShapes>
+        <elementListCompartment Id="053750e5-9ac0-4f85-86e1-1898c8a105d1" absoluteBounds="8.64, 1.46, 1.9700000000000002, 5.0569254557291661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="6c12a63c-cb6a-42c3-bec3-a8307586d254" absoluteBounds="5.625, 1, 2, 3.1170068359375">
+      <DataClassMoniker Name="/LINQ_STDOriginalDataContext/Mst_Locationnew" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4e500d3f-ce4f-4350-b5e6-1d4a9ad1bcb3" absoluteBounds="5.64, 1.46, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="666016b1-5032-479a-bb21-c589c12f5e5e" absoluteBounds="11.125, 1, 2, 3.3093082682291666">
+      <DataClassMoniker Name="/LINQ_STDOriginalDataContext/Mst_ServicePackagenew" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d4987429-1cf8-411a-97f2-f0afa0de5dc3" absoluteBounds="11.14, 1.46, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="004c6b64-2384-4a0e-96ce-cb9e9e8a9ab7" absoluteBounds="11.125, 4.625, 2, 2.9247054036458331">
+      <DataClassMoniker Name="/LINQ_STDOriginalDataContext/Mst_ServicePersonnew" />
+      <nestedChildShapes>
+        <elementListCompartment Id="492be39a-c1bf-45a2-ba99-27d741488b2c" absoluteBounds="11.14, 5.085, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c6762616-3793-4fce-9f8d-34c5090c8548" absoluteBounds="11.125, 7.75, 2, 3.1170068359375">
+      <DataClassMoniker Name="/LINQ_STDOriginalDataContext/Mst_ServicePackageItemnew" />
+      <nestedChildShapes>
+        <elementListCompartment Id="22cd1dc6-a911-401a-8996-b58e8399bfa4" absoluteBounds="11.14, 8.21, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="6626a639-d726-4b44-9cb0-6e8f0c360f08" absoluteBounds="13.5, 1, 2, 3.5016097005208326">
+      <DataClassMoniker Name="/LINQ_STDOriginalDataContext/Mst_ServicePackageFee" />
+      <nestedChildShapes>
+        <elementListCompartment Id="95019a02-5662-4b01-baf5-5433c1457f2f" absoluteBounds="13.515, 1.46, 1.9700000000000002, 2.941609700520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

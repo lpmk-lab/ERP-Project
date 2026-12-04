@@ -1,0 +1,100 @@
+﻿<%@ Page Title="" Language="C#" MasterPageFile="~/PortalAdministration/userInterfaces/moduleEMRMaster/master/FullFrameMaster_EMR.master" AutoEventWireup="true" CodeBehind="pageStoreIssue.aspx.cs" Inherits=" SS_MER_UI.PortalAdministration.userInterfaces.moduleInventory.storeIssue.BeforeFile.pageStoreIssue" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder_CSS" runat="server">
+    <link href='<%=ResolveUrl("~/PortalAdministration/plugins/WidgetsGallery/css/dx.common.css")%>' rel="stylesheet" />
+    <link href='<%=ResolveUrl("~/PortalAdministration/plugins/WidgetsGallery/css/dx.light.css")%>' rel="stylesheet" />
+    <link href='<%=ResolveUrl("~/PortalAdministration/plugins/bootstrap-datepicker/bootstrap-datepicker.css")%>' rel="stylesheet" />
+    <style>
+        @media (max-width: 767.98px) {
+            .menucrumb {
+                padding-top: 0;
+            }
+        }
+
+        li.BredCrud {
+            font-size: large;
+            margin-right: -15px;
+            margin-left: -10px;
+        }
+    </style>
+</asp:Content>
+
+<asp:Content ID="Content8" ContentPlaceHolderID="ContentPlaceTitle" runat="server">
+    <li class="BredCrud"><a href="#">> </a></li>
+    <li><a href="#">Inventory </a></li>
+    <li class="BredCrud"><a href="#">> </a></li>   
+    <li><a href="#">Issue List </a></li>
+</asp:Content>
+
+<asp:Content ID="Content6" ContentPlaceHolderID="ContentPlaceHolder_TopLeftMenu" runat="server">
+    <ol class="menucrumb">
+       <li>
+            <button class="btn  btn-dark   btn-rounded  btn-labeled" type="button" style="display: block;" id="refreshMRListBtn"><i class="btn-label ion-refresh"></i><span class="bold" data-translate="_reflesh">Refresh</span></button></li>
+   </ol>
+</asp:Content>
+
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder_Header" runat="server">
+</asp:Content>
+
+<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder_Body" runat="server">
+    <div id="page-content">
+        <div class="panel">
+            <div class="panel-body">
+                <div class="col-md-4">
+                    <div class="dx-viewport demo-container" id="mr_panel_list_background" style="min-height: 300px;">
+                        <div id="mr_gridContainer"></div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="dx-viewport demo-container" id="stockIssues_panel_list_background" style="min-height: 300px;">
+                        <div id="stockIssues_gridContainer"></div>
+                        <div class="options">
+                            <div class="option">
+                                <div id="autoExpand"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-2">
+                    <form class="form-horizontal" id="Form_detail">
+                        
+                        <div class="form-group">
+                            <div id="dp_calendar"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="col-md-6">
+                                <button class="btn btn-block btn-info " type="button" id="previousDate_btn"><i class="ion-arrow-left-a"></i><span class="bold" data-translate="_close" style="padding: 10px;">Previous</span></button>
+                            </div>
+                            <div class="col-md-6">
+                                <button class="btn btn-block btn-info" type="button" id="nextDate_btn"><span class="bold" data-translate="_close" style="padding: 10px;">Next</span> <i class="ion-arrow-right-a"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="col-md-1"></div>
+                            <div class="col-md-11">
+                                <div class="checkbox">
+                                    <input id="period_search" class="magic-checkbox" type="checkbox">
+                                    <label for="period_search">Search by Duration</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="date col-md-12" id="dtp_to_date" style="width: 100%"></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</asp:Content>
+<asp:Content ID="Content4" ContentPlaceHolderID="ContentPlaceHolder_JS" runat="server">
+    <script src='<%=ResolveUrl("../../../plugins/WidgetsGallery/js/jszip.min.js")%>'></script>
+    <script src='<%=ResolveUrl("../../../plugins/WidgetsGallery/js/dx.all.js")%>'></script>
+    <script src='<%= ResolveUrl("checkList.min.js")%>'></script>
+</asp:Content>
